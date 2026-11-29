@@ -1,6 +1,7 @@
 import { EdenSpinner } from "./EdenSpinner.js";
 import { EdenMessenger } from "../../utils/EdenMessenger.js";
 import { EDEN_PAGES} from "../../constants/eden-pages.config.js";
+import { TesAnalytics } from "../../utils/TesAnalytics.js";
 
 export const EdenContentArea = {
     ...EdenMessenger,
@@ -53,11 +54,15 @@ export const EdenContentArea = {
             this.container.innerHTML = page;
 
             this.notify('page','rendered', { id: pageId });
+            TesAnalytics.trackPageRendered(pageId);
 
         } catch (error) {
             console.log(error.message);
             this.renderError(error, pageId);
 
+            const errorCode = error?.status ?? error?.name ?? 'unknown';
+            TesAnalytics.trackPageLoadError(pageId, errorCode);
+            
             return false;
         }
     },
