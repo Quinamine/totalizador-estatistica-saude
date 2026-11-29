@@ -4,6 +4,7 @@ import { EdenSpinner } from "./../eden/EdenSpinner.js";
 import { EDEN_PAGES_WITHOUT_TOOLBAR } from '../../constants/eden-pages-without-toolbar.config.js';
 import { EdenStringFormatter } from "./../eden/EdenStringFormatter.js";
 import { TesItsComparison } from './../tes/TesItsComparison.js';
+import { TesAnalytics } from '../../utils/TesAnalytics.js';
 
 export const TesManager = {
     activeReportId: '',
@@ -356,6 +357,7 @@ export const TesManager = {
 
         if (count > 0) {
             this.saveToLocalStorage();
+            TesAnalytics.trackAutoZero(this.activeReportId);
 
             EdenToast.render({
                 message: `${count} células vazias preenchidas com 0.`,
@@ -398,6 +400,7 @@ export const TesManager = {
     print() {
         this.hideEmptyRowsForPrint();
         this.fillCopyFields();
+        TesAnalytics.trackPageExport();
 
         const now = new Date();
         const date = now.toLocaleDateString('pt-MZ', {
@@ -476,6 +479,7 @@ export const TesManager = {
         if (navigator.share) {
             try {
                 await navigator.share(shareData);
+                TesAnalytics.trackPortalShare(this.activeReportId);
                 return;
             } catch (err) {
                 console.log("Partilha nativa falhou ou foi cancelada. Usando fallback...");
@@ -484,7 +488,8 @@ export const TesManager = {
 
         try {
             await navigator.clipboard.writeText(fullText);
-
+            TesAnalytics.trackPortalShare(this.activeReportId);
+            
             EdenToast.render({
                 message: `Link copiado. Partilhe com os colegas.`,
                 type: 'success'
@@ -508,6 +513,8 @@ export const TesManager = {
 
             return;
         }
+
+        TesAnalytics.trackMedicineFilterOpen();
 
         filterContainer = document.createElement('div');
         filterContainer.classList.add('eden-c-filter', 'eden-u-print-none');
