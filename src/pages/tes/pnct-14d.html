@@ -53,15 +53,15 @@
         </div>
     </header>
 
-    <figure>
-        <div class="tes-pnct__section-header">SECÇÃO 1: FORMAÇÕES EM TB</div>
-
-        <table class="eden-c-table tes-pnct__table--compact-print" data-eden-js="tes-table" data-eden-row-label-col-index="0">
+    <table class="eden-c-table tes-pnct__table--compact-print" data-eden-js="tes-table" data-eden-row-label-col-index="0">
             <colgroup>
                 <col style="width: 310px">
                 <col span="9" style="width: 70px">
             </colgroup>
             <thead>
+                <tr>
+                    <th scope="colgroup" colspan="10" class="tes-pnct__section-header tes-pnct__section-header--dark">SECÇÃO 1: FORMAÇÕES EM TB</th>
+                </tr>
                 <tr>
                     <th rowspan="2" class="tes-pnct__header-cell--white"></th>
                     <th scope="col">1</th>
@@ -351,7 +351,7 @@
                             data-eden-group="total sec101_melhoria-qualidade sec101_total">
                     </td>
                     <td><input type="number" min="0" name="ape_diagnostico-tb" id="ape_diagnostico-tb"
-                            data-eden-group="total sec101_diagnostico-tb sec101_total"></td>
+                            data-eden-group="total sec101_diagnostico-tb sec1_total"></td>
                     <td><input type="number" min="0" name="ape_apss" id="ape_apss"
                             data-eden-group="total sec101_apss sec101_total"></td>
                     <td><input type="number" min="0" name="ape_monitoria-avaliacao" id="ape_monitoria-avaliacao"
@@ -484,7 +484,7 @@
                             tabindex="-1" readonly data-eden-total="total"></td>
                 </tr>
                 <tr>
-                    <th scope="row" class="eden-c-table__cell--toned"><b>Tota</b>l</th>
+                    <th scope="row" class="eden-c-table__cell--toned"><b>Total</b></th>
                     <td><input type="number" name="sec102_total_dots" id="sec102_total_dots" value="0" tabindex="-1"
                             readonly data-eden-total="sec102_dots">
                     </td>
@@ -510,12 +510,11 @@
                 </tr>
             </tbody>
         </table>
-    </figure>
 
     <!-- SECÇÃO 2: RECURSOS, GESTÃO DE TB E CONTROLO DE INFECÇÃO -->
-    <figure class="eden-u-margin-top-md">
-        <div class="tes-pnct__section-header">SECÇÃO 2: RECURSOS, GESTÃO DE TB E CONTROLO DE INFECÇÃO</div>
-
+    <div class="tes-pnct__section-container">
+        <h2 class="tes-pnct__section-header tes-pnct__section-header--dark">SECÇÃO 2: RECURSOS, GESTÃO DE TB E
+            CONTROLO DE INFECÇÃO</h2>
         <div class="tes-pnct__split-tables tes-pnct__split-tables--2-cols">
             <!-- BLOCO 1: GESTÃO DO PROGRAMA DA TB -->
             <table class="eden-c-table">
@@ -644,7 +643,7 @@
                 </tbody>
             </table>
         </div>
-    </figure>
+    </div>
 
     <!-- ÁREA DE OBSERVAÇÕES -->
     <div class="tes-pnct__observations-box">
