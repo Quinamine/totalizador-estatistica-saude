@@ -62,13 +62,6 @@
     footer {
         margin-top: var(--eden-sys-space-400);
     }
-
-
-    @media print {
-        .eden-c-table__cell--na {
-            background-color: #9b9e9f !important;
-        }
-    }
 }
 
 .tes-nutricao {

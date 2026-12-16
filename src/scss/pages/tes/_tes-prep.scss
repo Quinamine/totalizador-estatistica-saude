@@ -216,12 +216,6 @@
             visibility: visible;
             transform: translate(45px, 7px);
         }
-
-        .eden-c-table__cell--na {
-            background-color: #9b9e9f;
-            background-color: oklch(0.65 0.01 var(--eden-ref-primary-hue)) !important;
-        }
-
     }
 
 }

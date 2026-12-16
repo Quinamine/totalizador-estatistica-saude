@@ -220,7 +220,7 @@
             height: var(--eden-sys-space-200);
 
             @media print {
-                background-color: var(--_cell-na-bg);
+                background-color: var(--eden-table-cell-na-bg);
             }
         }
 
@@ -231,7 +231,7 @@
                 height: var(--eden-sys-space-150);
 
                 @media print {
-                    background-color: var(--_cell-na-bg);
+                    background-color: var(--eden-table-cell-na-bg);
                 }
             }
         }
@@ -240,7 +240,7 @@
 
             th,
             td {
-                background-color: var(--_cell-na-bg);
+                background-color: var(--eden-table-cell-na-bg);
                 border-block: 1px solid #{$eden-ref-neutral-0};
             }
         }
@@ -277,15 +277,6 @@
 
         &__gov span {
             font-weight: var(--eden-sys-font-weight-bold);
-        }
-
-        table {
-            --_cell-na-bg: #757b80;
-
-            @supports (background-color: oklch(100% 0 0)) {
-                --_cell-na-bg: oklch(0.55 0.01 var(--eden-ref-primary-hue));
-            }
-
         }
 
         footer,
