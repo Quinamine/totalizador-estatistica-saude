@@ -5,7 +5,7 @@
     --eden-sys-figure-spacing-y-end: 0;
     --_header-bg: #cccccc;
 
-    @supports (background-color: oklch(0% 0 0)) {
+    @supports (background-color: oklch(100% 0 0)) {
         --_header-bg: oklch(0.86 0.01 var(--eden-ref-primary-hue));
     }
 
@@ -282,7 +282,7 @@
         table {
             --_cell-na-bg: #757b80;
 
-            @supports (background-color: oklch(0% 0 0)) {
+            @supports (background-color: oklch(100% 0 0)) {
                 --_cell-na-bg: oklch(0.55 0.01 var(--eden-ref-primary-hue));
             }
 

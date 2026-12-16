@@ -4,10 +4,10 @@
 $eden-ref-primary-hue: var(--eden-ref-primary-hue);
 
 // 1.3 Achromatic Tokens (Chroma 0) - optimized for print
-$eden-ref-neutral-0: oklch(0% 0 0);
-$eden-ref-neutral-40: oklch(40% 0 0);
-$eden-ref-neutral-80: oklch(80% 0 0);
-$eden-ref-neutral-100: oklch(100% 0 0);
+$eden-ref-neutral-0: #000000;
+$eden-ref-neutral-40: #5c5c5c;
+$eden-ref-neutral-80: #c6c6c6;
+$eden-ref-neutral-100: #ffffff;
 
 // 1.4 Neutral Low and Mid Saturation
 $eden-ref-neutral-98-01: #{oklch(98% 0.01 $eden-ref-primary-hue)};

@@ -10,7 +10,7 @@
     --_header-row-margin-b: 0;
     --_header-row-gap: 0;
 
-    @supports (background-color: oklch(0% 0 0)) {
+    @supports (background-color: oklch(100% 0 0)) {
         --_header-bg: oklch(0.93 0.005 var(--eden-ref-primary-hue));
     }
 

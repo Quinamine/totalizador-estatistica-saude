@@ -4,7 +4,7 @@
     --eden-sys-page-content-offset-top: 0.5cm;
     --_header-bg: #f8f8f8;
 
-    @supports (color: oklch(0% 0 0)) {
+    @supports (color: oklch(100% 0 0)) {
         --_header-bg: oklch(97.8% 0.005 var(--eden-ref-primary-hue));
     }
 

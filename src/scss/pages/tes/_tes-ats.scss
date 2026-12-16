@@ -4,11 +4,17 @@
     --_label-font-size: 0.6875rem;
     --_default-cell-width: 70px;
     --_zebra-color: #f4f4f4;
-    --_zebra-color: oklch(0.98 0.005 var(--eden-ref-primary-hue));
+
+    @supports (background-color: oklch(100% 0 0)) {
+        --_zebra-color: oklch(0.98 0.005 var(--eden-ref-primary-hue));
+    }
 
     @media print {
         --_zebra-color: #e9eff5;
-        --_zebra-color: #{$eden-ref-neutral-95-01};
+
+        @supports (background-color: oklch(100% 0 0)) {
+            --_zebra-color: #{$eden-ref-neutral-95-01};
+        }
     }
 
 
