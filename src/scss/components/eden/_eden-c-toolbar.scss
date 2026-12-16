@@ -51,7 +51,7 @@
     }
 }
 
-.has-eden-toolbar {
+.has-toolbar {
     .eden-c-toolbar {
         --_translate-y: calc(var(--eden-sys-keyboard-height) * -1);
 
@@ -61,7 +61,7 @@
     }
 }
 
-.has-eden-toolbar.has-keyboard-open {
+.has-toolbar.has-keyboard-open {
     .eden-c-toolbar {
         @include mobile-landscape {
             --_translate-y: 100%;
@@ -69,7 +69,7 @@
     }
 }
 
-.has-eden-balancete-active {
+.has-balancete-active {
     .eden-c-toolbar__action--filter {
         display: inline-flex;
     }

@@ -1,4 +1,4 @@
-<div class="eden-c-page eden-c-page--landscape-paginated tes-balancete" data-eden-js="tes-report">
+<div class="eden-c-page eden-c-page--landscape-paginated tes-balancete" data-js="tes-report">
     <header class="tes-balancete__header">
         <div class="tes-balancete__header-col tes-balancete__model eden-u-border-top  eden-u-border-right">
             <span class="eden-u-text-vertical">CMAM - Modelo 01</span>
@@ -133,7 +133,7 @@
             </div>
         </div>
     </header>
-    <table class="eden-c-table" data-eden-is-requisition="true" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-is-requisition="true" data-row-label-col-index="1">
         <colgroup>
             <col style="width: var(--_fnm-cell-width)">
             <col style="width: var(--_medicine-cell-width)">
@@ -144,11 +144,11 @@
         </colgroup>
         <thead>
             <tr>
-                <th scope="col" rowspan="4" data-eden-col-label="c1">FNM</th>
+                <th scope="col" rowspan="4" data-col-label="c1">FNM</th>
                 <th scope="col" rowspan="4">
                     <div class="tes-balancete__designation-box">
                         <div  class="tes-balancete__designation-title">
-                            <span data-eden-col-label="c2">Designação</span>
+                            <span data-col-label="c2">Designação</span>
                         </div>
                         <div  class="tes-balancete__designation-subtitles">
                             <span>Nome</span>
@@ -158,8 +158,8 @@
                     </div>
                 </th>
                 <th scope="colgroup" colspan="8"><b>Requisição do Nível Provincial ou Distrital</b></th>
-                <th scope="colgroup" rowspan="4" data-eden-col-label="c11">Quantidade Pedida</th>
-                <th scope="colgroup" rowspan="4" data-eden-col-label="c12">Qtd. Autorizada <br> pelo Responsável <br>
+                <th scope="colgroup" rowspan="4" data-col-label="c11">Quantidade Pedida</th>
+                <th scope="colgroup" rowspan="4" data-col-label="c12">Qtd. Autorizada <br> pelo Responsável <br>
                     Clínico</th>
             </tr>
             <tr>
@@ -167,14 +167,14 @@
                 <th scope="colgroup" colspan="3"><b>Controlo de Inventário</b></th>
             </tr>
             <tr>
-                <th data-eden-col-label="c3">Stock no Início <br> do Período</th>
-                <th data-eden-col-label="c4">Soma das <br> Entradas</th>
-                <th data-eden-col-label="c5">Soma das <br> Saídas</th>
-                <th data-eden-col-label="c6">Stock Teórico Fim <br> do Período</th>
-                <th data-eden-col-label="c7">Total dos <br> Pedidos</th>
-                <th data-eden-col-label="c8">Inventário do <br> Stock</th>
-                <th data-eden-col-label="c9">Diferença</th>
-                <th rowspan="2" data-eden-col-label="c10">Quantidade a <br> Requisitar</th>
+                <th data-col-label="c3">Stock no Início <br> do Período</th>
+                <th data-col-label="c4">Soma das <br> Entradas</th>
+                <th data-col-label="c5">Soma das <br> Saídas</th>
+                <th data-col-label="c6">Stock Teórico Fim <br> do Período</th>
+                <th data-col-label="c7">Total dos <br> Pedidos</th>
+                <th data-col-label="c8">Inventário do <br> Stock</th>
+                <th data-col-label="c9">Diferença</th>
+                <th rowspan="2" data-col-label="c10">Quantidade a <br> Requisitar</th>
             </tr>
             <tr>
                 <th>SI</th>
@@ -189,7 +189,7 @@
                 <td colspan="100%" class="eden-u-cell-spacer"></td>
             </tr>
         </thead>
-        <tbody data-eden-js="balancete-tbody">
+        <tbody data-js="balancete-tbody">
         </tbody>
         <tfoot>
             <tr class="eden-u-row-spacer-sm">
@@ -215,19 +215,19 @@
         <div class="tes-balancete__sidebar-group">
 
             <div class="tes-balancete__sidebar-item">
-                <input type="checkbox" id="copy-original" name="document-copy" data-eden-copy="original"
+                <input type="checkbox" id="copy-original" name="document-copy" data-copy="original"
                     class="tes-balancete-sidebar__checkbox eden-u-text-vertical" checked>
                 <label for="copy-original" class="tes-balancete-sidebar__label eden-u-text-vertical">Original</label>
             </div>
 
             <div class="tes-balancete__sidebar-item">
-                <input type="checkbox" id="copy-duplicate" name="document-copy" data-eden-copy="duplicate"
+                <input type="checkbox" id="copy-duplicate" name="document-copy" data-copy="duplicate"
                     class="tes-balancete-sidebar__checkbox">
                 <label for="copy-duplicate" class="tes-balancete-sidebar__label eden-u-text-vertical">Duplicado</label>
             </div>
 
             <div class="tes-balancete__sidebar-item">
-                <input type="checkbox" id="copy-triplicate" name="document-copy" data-eden-copy="triplicate"
+                <input type="checkbox" id="copy-triplicate" name="document-copy" data-copy="triplicate"
                     class="tes-balancete-sidebar__checkbox">
                 <label for="copy-triplicate" class="tes-balancete-sidebar__label eden-u-text-vertical">Triplicado</label>
             </div>

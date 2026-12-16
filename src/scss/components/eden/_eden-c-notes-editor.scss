@@ -42,7 +42,7 @@
             }
 
             &::before {
-                content: attr(data-eden-placeholder);
+                content: attr(data-placeholder);
                 color: var(--eden-sys-surface-content-200);
                 pointer-events: none;
                 position: absolute;

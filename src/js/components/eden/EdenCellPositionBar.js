@@ -13,8 +13,8 @@ export const EdenCellPositionBar = {
     },
 
     cacheElements() {
-        this.container = document.querySelector('[data-eden-js="cell-position-bar"]');
-        this.contentArea = document.querySelector('[data-eden-js="content-area"]');
+        this.container = document.querySelector('[data-js="cell-position-bar"]');
+        this.contentArea = document.querySelector('[data-js="content-area"]');
     },
 
     bindEvents() {
@@ -39,18 +39,18 @@ export const EdenCellPositionBar = {
 
         if (!td || !tr || !table) return { rowCategoryLabel: null, rowLabel: null, colLabel: null, complementaryLabel: null };
 
-        const isBalanceteRequisition = table.dataset.edenIsRequisition === 'true';
+        const isBalanceteRequisition = table.dataset.isRequisition === 'true';
 
-        const rowLabelColIndex = td.dataset.edenRowLabelColIndex ?? tr.dataset.edenRowLabelColIndex ?? table.dataset.edenRowLabelColIndex;
+        const rowLabelColIndex = td.dataset.rowLabelColIndex ?? tr.dataset.rowLabelColIndex ?? table.dataset.rowLabelColIndex;
         let rowLabel = tr.children[rowLabelColIndex] || null;
 
         if (isBalanceteRequisition && rowLabel) {
             rowLabel = rowLabel.querySelector('input');
         }
 
-        const rowCategoryId = td.dataset.edenRowCategoryId ?? tr.dataset.edenRowCategoryId;
-        const rowCategoryLabel = table.querySelector(`[data-eden-row-category-label="${rowCategoryId}"]`) ||
-            document.querySelector(`[data-eden-row-category-label="${rowCategoryId}"]`);
+        const rowCategoryId = td.dataset.rowCategoryId ?? tr.dataset.rowCategoryId;
+        const rowCategoryLabel = table.querySelector(`[data-row-category-label="${rowCategoryId}"]`) ||
+            document.querySelector(`[data-row-category-label="${rowCategoryId}"]`);
 
         const thOffset = tr.querySelectorAll('th').length;
         const tdOffset = Array.from(tr.children).filter(el =>
@@ -60,7 +60,7 @@ export const EdenCellPositionBar = {
             !el.querySelector('input')
         ).length;
 
-        let colId = td.dataset.edenColLabelIndex ?? (td.cellIndex - thOffset - tdOffset) + 1;
+        let colId = td.dataset.colLabelIndex ?? (td.cellIndex - thOffset - tdOffset) + 1;
 
         const isDahModule = table.closest('div.tes-dah');
         const hasTdSpacer = Array.from(tr.children).some(el => el.matches('.eden-u-cell-spacer'));
@@ -68,9 +68,9 @@ export const EdenCellPositionBar = {
             colId = Number(colId) - 1;
         }
 
-        let colLabel = table.querySelector(`[data-eden-col-label~="c${colId}"]`);
+        let colLabel = table.querySelector(`[data-col-label~="c${colId}"]`);
         const complementaryId = colId;
-        let complementaryLabel = table.querySelector(`[data-eden-complementary-label~="c${complementaryId}"]`);
+        let complementaryLabel = table.querySelector(`[data-complementary-label~="c${complementaryId}"]`);
 
         // NUTRITION MODULE 
         const isNutritionModule = table.closest('div.tes-nutricao');
@@ -78,7 +78,7 @@ export const EdenCellPositionBar = {
         if (isNutritionModule && isFormulaInput) {
             rowLabel = field.previousElementSibling ? field.previousElementSibling : null;
 
-            if (tr?.dataset?.edenRowCategoryId === "desparasitacao") {
+            if (tr?.dataset?.rowCategoryId === "desparasitacao") {
                 complementaryLabel = tr.children[0];
             }
         }
@@ -86,7 +86,7 @@ export const EdenCellPositionBar = {
         // ITS MODULE
         const isItsModule = table.closest('div.tes-its');
         if (isItsModule) {
-            const compEls = table.querySelectorAll(`[data-eden-complementary-label~="c${colId}"]`);
+            const compEls = table.querySelectorAll(`[data-complementary-label~="c${colId}"]`);
             if (compEls.length > 0) {
                 const combinedText = Array.from(compEls)
                     .map(el => (el.textContent || '').replace(/\s+/g, ' ').trim())
@@ -103,15 +103,15 @@ export const EdenCellPositionBar = {
         // ATS MODULE
         const isAtsModule = table.closest('div.tes-ats');
         if (isAtsModule) {
-            const hasRowGroup = tr.dataset.edenRowGroupId;
+            const hasRowGroup = tr.dataset.rowGroupId;
             if (hasRowGroup) {
-                const id = tr.dataset.edenRowGroupId;
-                const label = table.querySelector(`[data-eden-row-group-label="${id}"]`);
+                const id = tr.dataset.rowGroupId;
+                const label = table.querySelector(`[data-row-group-label="${id}"]`);
 
                 complementaryLabel = label;
             }
 
-            colLabel = document.querySelector(`[data-eden-col-label~="c${colId}"]`)
+            colLabel = document.querySelector(`[data-col-label~="c${colId}"]`)
 
         }
 

@@ -12,7 +12,7 @@ export const EdenContentArea = {
     },
     
     cacheElements() {
-        this.container = document.querySelector('[data-eden-js="content-area"]');
+        this.container = document.querySelector('[data-js="content-area"]');
     },
 
     bindEvents() {
@@ -91,7 +91,7 @@ export const EdenContentArea = {
         let buttons = '';
 
         if (error.status !== 404) {
-            buttons += `<button class="eden-c-button eden-c-button--primary" data-eden-action="page:render" data-eden-page-id="${pageId}">Tentar novamente</button>`;
+            buttons += `<button class="eden-c-button eden-c-button--primary" data-action="page:render" data-page-id="${pageId}">Tentar novamente</button>`;
         }
         
         if (error.status !== 404 && error.status !== 500 && error.name !== 'TypeError') {

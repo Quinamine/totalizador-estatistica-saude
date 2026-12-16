@@ -83,7 +83,7 @@
             transition: opacity var(--eden-sys-duration-standard) var(--eden-sys-motion-entrance), 
                         display var(--eden-sys-duration-standard) allow-discrete;
 
-            .has-eden-sidebar-closed & {
+            .has-sidebar-closed & {
                 opacity: 1;
                 display: flex;
 

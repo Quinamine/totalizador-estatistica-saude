@@ -1,9 +1,9 @@
 export const TesItsComparison = {
-    containerSelector: '[data-eden-js="its-indicator-comparison"]',
+    containerSelector: '[data-js="its-indicator-comparison"]',
     contentArea: null,
 
     init() {
-        this.contentArea = document.querySelector('[data-eden-js="content-area"]');
+        this.contentArea = document.querySelector('[data-js="content-area"]');
         if (!this.contentArea) return;
 
         this.bindEvents();

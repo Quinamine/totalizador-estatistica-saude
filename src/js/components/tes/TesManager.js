@@ -9,7 +9,7 @@ import { TesAnalytics } from '../../utils/TesAnalytics.js';
 export const TesManager = {
     activeReportId: '',
     saveTimeout: null,
-    totalTriggerSelector: '[data-eden-group]',
+    totalTriggerSelector: '[data-group]',
 
     get readWriteFields() {
         return Array.from(this.reportFields || []).filter(field => !field.readOnly);
@@ -36,20 +36,20 @@ export const TesManager = {
     },
 
     cacheElements() {
-        this.contentArea = document.querySelector('[data-eden-js="content-area"]');
+        this.contentArea = document.querySelector('[data-js="content-area"]');
     },
 
     refreshFields() {
         if (!this.contentArea) return;
         this.reportFields = this.contentArea.querySelectorAll('input');
-        this.pNotes = this.contentArea.querySelector('[data-eden-js="report-notes"]');
+        this.pNotes = this.contentArea.querySelector('[data-js="report-notes"]');
     },
 
     bindEvents() {
         document.addEventListener('eden:page:rendered', ({ detail }) => {
             this.activeReportId = detail.id;
 
-            document.body.classList.remove('has-eden-balancete-active');
+            document.body.classList.remove('has-balancete-active');
 
             if (EDEN_PAGES_WITHOUT_TOOLBAR.includes(this.activeReportId)) return;
 
@@ -61,7 +61,7 @@ export const TesManager = {
             this.refreshFields();
             this.loadFromStorage();
 
-            document.body.classList.add('has-eden-balancete-active');
+            document.body.classList.add('has-balancete-active');
         });
 
         document.addEventListener('eden:trigger:report-clear-request', () => {
@@ -110,7 +110,7 @@ export const TesManager = {
             if ((e.ctrlKey || e.metaKey) && (e.key.toLowerCase() === 'p')) {
                 e.preventDefault();
 
-                const isReportRendered = this.contentArea.querySelector('[data-eden-js="tes-report"]');
+                const isReportRendered = this.contentArea.querySelector('[data-js="tes-report"]');
                 if (isReportRendered) {
                     this.print();
                 } else {
@@ -134,14 +134,14 @@ export const TesManager = {
             if (e.target.name === 'document-copy') {
                 this.radioCheckboxes(e.target, 'input[name="document-copy"]');
 
-                const reportPage = this.contentArea.querySelector('[data-eden-js="tes-report"]');
+                const reportPage = this.contentArea.querySelector('[data-js="tes-report"]');
                 if (!reportPage) return;
 
                 reportPage.classList.remove('tes-balancete--duplicate', 'tes-balancete--triplicate');
 
-                if (e.target.dataset?.edenCopy === 'duplicate') {
+                if (e.target.dataset?.copy === 'duplicate') {
                     reportPage.classList.add('tes-balancete--duplicate');
-                } else if (e.target.dataset?.edenCopy === 'triplicate') {
+                } else if (e.target.dataset?.copy === 'triplicate') {
                     reportPage.classList.add('tes-balancete--triplicate');
                 }
             }
@@ -163,7 +163,7 @@ export const TesManager = {
     },
 
     updateRelatedTotals(field) {
-        const sourceIds = field.dataset?.edenGroup?.split(' ').map(id => id.trim()) || [];
+        const sourceIds = field.dataset?.group?.split(' ').map(id => id.trim()) || [];
         const currentRowElement = field.closest('tr');
         const verticalFormatPattern = /^(sec|s)\d+-?_[a-z0-9\-]+(_(col)?.+)?$/i;
 
@@ -171,8 +171,8 @@ export const TesManager = {
             const isGlobalContext = verticalFormatPattern.test(id);
             const searchContext = isGlobalContext ? document : (currentRowElement || document);
 
-            const sourceElements = searchContext.querySelectorAll(`[data-eden-group~="${id}"]`);
-            const totalFieldElement = searchContext.querySelector(`[data-eden-total="${id}"]`);
+            const sourceElements = searchContext.querySelectorAll(`[data-group~="${id}"]`);
+            const totalFieldElement = searchContext.querySelector(`[data-total="${id}"]`);
 
             if (!totalFieldElement) return;
             totalFieldElement.value = this.calculateTotal(sourceElements);
@@ -185,8 +185,8 @@ export const TesManager = {
         const dataset = fieldElement.dataset;
 
         // Módulos: Requisição Balancete e PNCT 8
-        if (dataset.edenDifference) {
-            const [actualId, theoreticalId] = dataset.edenDifference.split(' ');
+        if (dataset.difference) {
+            const [actualId, theoreticalId] = dataset.difference.split(' ');
             const actualValue = Number(document.getElementById(actualId)?.value) || 0;
             const theoreticalValue = Number(document.getElementById(theoreticalId)?.value) || 0;
 
@@ -194,10 +194,10 @@ export const TesManager = {
         }
 
         // Módulos: DAH (Linha 5)
-        if (dataset.edenInitial !== undefined || dataset.edenAdditions !== undefined) {
-            const initialId = dataset.edenInitial;
-            const deductionId = dataset.edenDeduction;
-            const additionsIdsStr = dataset.edenAdditions || '';
+        if (dataset.initial !== undefined || dataset.additions !== undefined) {
+            const initialId = dataset.initial;
+            const deductionId = dataset.deduction;
+            const additionsIdsStr = dataset.additions || '';
 
             const initial = Number(document.getElementById(initialId)?.value) || 0;
             const deductions = Number(document.getElementById(deductionId)?.value) || 0;
@@ -213,8 +213,8 @@ export const TesManager = {
         }
 
         // Módulos: Requisição Balancete, HIV/SIDA, TDA 1
-        if (dataset.edenEndingBalance) {
-            const [initialId, additionsId, deductionsId] = dataset.edenEndingBalance.split(' ');
+        if (dataset.endingBalance) {
+            const [initialId, additionsId, deductionsId] = dataset.endingBalance.split(' ');
 
             fieldElement.value = this.calculateEndingBalance(
                 document.getElementById(initialId)?.value || 0,
@@ -224,8 +224,8 @@ export const TesManager = {
         }
 
         // Módulos: Requisição Balancete
-        if (dataset.edenQuantityToRequisition) {
-            const [totalIssuesId, physicalStockId] = dataset.edenQuantityToRequisition.split(' ');
+        if (dataset.quantityToRequisition) {
+            const [totalIssuesId, physicalStockId] = dataset.quantityToRequisition.split(' ');
             const totalIssuesValue = Number(document.getElementById(totalIssuesId)?.value) || 0;
             const physicalStockValue = Number(document.getElementById(physicalStockId)?.value) || 0;
 
@@ -234,8 +234,8 @@ export const TesManager = {
         }
 
         // Módulos: PNCT 8
-        if (dataset.edenUnevaluated) {
-            const [evaluationId, ...outcomeIds] = dataset.edenUnevaluated.split(' ');
+        if (dataset.unevaluated) {
+            const [evaluationId, ...outcomeIds] = dataset.unevaluated.split(' ');
             const evaluationValue = Number(document.getElementById(evaluationId)?.value) || 0;
 
             const outcomesSumValue = outcomeIds.reduce((sum, outcomeId) => {
@@ -247,8 +247,8 @@ export const TesManager = {
         }
 
         // Módulos: TDA 1
-        if (dataset.edenProportion) {
-            const [numId, denId] = dataset.edenProportion.split(' ');
+        if (dataset.proportion) {
+            const [numId, denId] = dataset.proportion.split(' ');
             const numerator = Number(document.getElementById(numId)?.value || 0);
             const denominator = Number(document.getElementById(denId)?.value || 0);
 
@@ -372,7 +372,7 @@ export const TesManager = {
     },
 
     hideEmptyRowsForPrint() {
-        const rows = this.contentArea.querySelectorAll('[data-eden-js="balancete-tbody"] tr');
+        const rows = this.contentArea.querySelectorAll('[data-js="balancete-tbody"] tr');
 
         rows.forEach(row => {
             const medicineInput = row.querySelector('input[name$="-c2"]');
@@ -421,7 +421,7 @@ export const TesManager = {
         const pageFooter = document.createElement('div');
         pageFooter.classList.add('eden-c-page-footer');
 
-        const reportElement = document.querySelector('[data-eden-js="tes-report"]');
+        const reportElement = document.querySelector('[data-js="tes-report"]');
         const isMultiPage = reportElement
             ? Array.from(reportElement.classList).some(cls => cls.endsWith('paginated'))
             : false;
@@ -557,7 +557,7 @@ export const TesManager = {
 
     filterMedicine(query) {
         if (!this.contentArea) return;
-        const tbody = this.contentArea.querySelector('[data-eden-js="balancete-tbody"]');
+        const tbody = this.contentArea.querySelector('[data-js="balancete-tbody"]');
         if (!tbody) return;
 
         const rows = tbody.querySelectorAll('tr:not(.tes-balancete__no-results)');
@@ -568,7 +568,7 @@ export const TesManager = {
         let totalMatches = 0;
 
         rows.forEach(row => {
-            const medicineField = row.querySelector('[data-eden-js="balancete-medicine"]');
+            const medicineField = row.querySelector('[data-js="balancete-medicine"]');
             if (!medicineField) return;
 
             const medicineName = EdenStringFormatter.clean(medicineField.value);

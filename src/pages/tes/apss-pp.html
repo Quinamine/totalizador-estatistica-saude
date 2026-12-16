@@ -1,4 +1,4 @@
-<div class="eden-c-page eden-c-page--portrait tes-apss" data-eden-js="tes-report">
+<div class="eden-c-page eden-c-page--portrait tes-apss" data-js="tes-report">
     <header class="tes-apss__header">
         <div class="tes-apss__header-row">
             <figure class="tes-c-gov tes-c-gov--text-uppercase">
@@ -41,7 +41,7 @@
         </div>
     </header>
 
-    <table class="eden-c-table" data-eden-row-label-col-index="2">
+    <table class="eden-c-table" data-row-label-col-index="2">
         <colgroup>
             <col style="width: 95px">
             <col style="width: 40px">
@@ -79,16 +79,16 @@
                         <input type="text" id="apss-period" placeholder="____/____ - ____/____">
                     </div>
                 </th>
-                <th scope="colgroup" colspan="3" data-eden-col-label="c1 c2">0-14 anos</th>
-                <th scope="colgroup" colspan="3" data-eden-col-label="c4 c5">15/+ anos</th>
+                <th scope="colgroup" colspan="3" data-col-label="c1 c2">0-14 anos</th>
+                <th scope="colgroup" colspan="3" data-col-label="c4 c5">15/+ anos</th>
                 <th scope="col" rowspan="2">TOTAL GERAL</th>
             </tr>
             <tr>
-                <th scope="col" data-eden-complementary-label="c1">Masc.</th>
-                <th scope="col" data-eden-complementary-label="c2">Fem.</th>
+                <th scope="col" data-complementary-label="c1">Masc.</th>
+                <th scope="col" data-complementary-label="c2">Fem.</th>
                 <th scope="col">Total Grupo</th>
-                <th scope="col" data-eden-complementary-label="c4">Masc.</th>
-                <th scope="col" data-eden-complementary-label="c5">Fem.</th>
+                <th scope="col" data-complementary-label="c4">Masc.</th>
+                <th scope="col" data-complementary-label="c5">Fem.</th>
                 <th scope="col">Total Grupo</th>
             </tr>
         </thead>
@@ -102,16 +102,16 @@
                     <span class="tes-apss__period-text">durante o trimestre</span>
                 </th>
                 <td><input type="number" min="0" name="revelacao-diagnostico_0-14_masc"
-                        id="revelacao-diagnostico_0-14_masc" data-eden-group="total-0-14 tot-geral"></td>
+                        id="revelacao-diagnostico_0-14_masc" data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" min="0" name="revelacao-diagnostico_0-14_fem"
-                        id="revelacao-diagnostico_0-14_fem" data-eden-group="total-0-14 tot-geral"></td>
+                        id="revelacao-diagnostico_0-14_fem" data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" name="revelacao-diagnostico_0-14_total" id="revelacao-diagnostico_0-14_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-0-14"></td>
+                        value="0" tabindex="-1" readonly data-total="total-0-14"></td>
                 <td class="eden-c-table__cell--na"></td>
                 <td class="eden-c-table__cell--na"></td>
                 <td class="eden-c-table__cell--na"></td>
                 <td><input type="number" name="revelacao-diagnostico_total-geral" id="revelacao-diagnostico_total-geral"
-                        value="0" tabindex="-1" readonly data-eden-total="tot-geral"></td>
+                        value="0" tabindex="-1" readonly data-total="tot-geral"></td>
             </tr>
 
             <!-- B1: Sessões de APSS e PP (Início cuidados HIV / Pré-TARV) -->
@@ -123,40 +123,40 @@
                         class="tes-apss__period-text">durante o trimestre</span> e que receberam aconselhamento Pré-TARV
                     no mesmo período</th>
                 <td><input type="number" min="0" name="sessoes-pre-tarv_0-14_masc" id="sessoes-pre-tarv_0-14_masc"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" min="0" name="sessoes-pre-tarv_0-14_fem" id="sessoes-pre-tarv_0-14_fem"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" name="sessoes-pre-tarv_0-14_total" id="sessoes-pre-tarv_0-14_total" value="0"
-                        tabindex="-1" readonly data-eden-total="total-0-14"></td>
+                        tabindex="-1" readonly data-total="total-0-14"></td>
                 <td><input type="number" min="0" name="sessoes-pre-tarv_15-plus_masc" id="sessoes-pre-tarv_15-plus_masc"
-                        data-eden-group="total-15-plus tot-geral"></td>
+                        data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" min="0" name="sessoes-pre-tarv_15-plus_fem" id="sessoes-pre-tarv_15-plus_fem"
-                        data-eden-group="total-15-plus tot-geral"></td>
+                        data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" name="sessoes-pre-tarv_15-plus_total" id="sessoes-pre-tarv_15-plus_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-15-plus"></td>
+                        value="0" tabindex="-1" readonly data-total="total-15-plus"></td>
                 <td><input type="number" name="sessoes-pre-tarv_total-geral" id="sessoes-pre-tarv_total-geral" value="0"
-                        tabindex="-1" readonly data-eden-total="tot-geral"></td>
+                        tabindex="-1" readonly data-total="tot-geral"></td>
             </tr>
 
             <!-- C1: Sessões de APSS e PP (Activos em TARV / Seguimento de adesão) -->
-            <tr data-eden-row-label-col-index="1">
+            <tr data-row-label-col-index="1">
                 <th scope="row" class="tes-apss__row-number">C1</th>
                 <th scope="row">Nº total de pacientes activos em TARV que receberam seguimento de adesão <span
                         class="tes-apss__period-text">durante o trimestre</span></th>
                 <td><input type="number" min="0" name="seguimento-adesao_0-14_masc" id="seguimento-adesao_0-14_masc"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" min="0" name="seguimento-adesao_0-14_fem" id="seguimento-adesao_0-14_fem"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" name="seguimento-adesao_0-14_total" id="seguimento-adesao_0-14_total" value="0"
-                        tabindex="-1" readonly data-eden-total="total-0-14"></td>
+                        tabindex="-1" readonly data-total="total-0-14"></td>
                 <td><input type="number" min="0" name="seguimento-adesao_15-plus_masc"
-                        id="seguimento-adesao_15-plus_masc" data-eden-group="total-15-plus tot-geral"></td>
+                        id="seguimento-adesao_15-plus_masc" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" min="0" name="seguimento-adesao_15-plus_fem" id="seguimento-adesao_15-plus_fem"
-                        data-eden-group="total-15-plus tot-geral"></td>
+                        data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" name="seguimento-adesao_15-plus_total" id="seguimento-adesao_15-plus_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-15-plus"></td>
+                        value="0" tabindex="-1" readonly data-total="total-15-plus"></td>
                 <td><input type="number" name="seguimento-adesao_total-geral" id="seguimento-adesao_total-geral"
-                        value="0" tabindex="-1" readonly data-eden-total="tot-geral"></td>
+                        value="0" tabindex="-1" readonly data-total="tot-geral"></td>
             </tr>
 
             <!-- D1: Pacote Completo PP -->
@@ -171,13 +171,13 @@
                 <td class="eden-c-table__cell--na"></td>
                 <td class="eden-c-table__cell--na"></td>
                 <td><input type="number" min="0" name="pacote-completo-pp_15-plus_masc"
-                        id="pacote-completo-pp_15-plus_masc" data-eden-group="total-15-plus tot-geral"></td>
+                        id="pacote-completo-pp_15-plus_masc" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" min="0" name="pacote-completo-pp_15-plus_fem"
-                        id="pacote-completo-pp_15-plus_fem" data-eden-group="total-15-plus tot-geral"></td>
+                        id="pacote-completo-pp_15-plus_fem" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" name="pacote-completo-pp_15-plus_total" id="pacote-completo-pp_15-plus_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-15-plus"></td>
+                        value="0" tabindex="-1" readonly data-total="total-15-plus"></td>
                 <td><input type="number" name="pacote-completo-pp_total-geral" id="pacote-completo-pp_total-geral"
-                        value="0" tabindex="-1" readonly data-eden-total="tot-geral"></td>
+                        value="0" tabindex="-1" readonly data-total="tot-geral"></td>
             </tr>
 
             <!-- E1: Chamadas e Visitas Domiciliares (Referidos) -->
@@ -188,63 +188,63 @@
                 <th scope="row">Nº de pacientes faltosos e abandonos referidos para chamadas e/ou visitas de
                     reintegração <span class="tes-apss__period-text">durante o trimestre</span></th>
                 <td><input type="number" min="0" name="faltosos-referidos_0-14_masc" id="faltosos-referidos_0-14_masc"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" min="0" name="faltosos-referidos_0-14_fem" id="faltosos-referidos_0-14_fem"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" name="faltosos-referidos_0-14_total" id="faltosos-referidos_0-14_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-0-14"></td>
+                        value="0" tabindex="-1" readonly data-total="total-0-14"></td>
                 <td><input type="number" min="0" name="faltosos-referidos_15-plus_masc"
-                        id="faltosos-referidos_15-plus_masc" data-eden-group="total-15-plus tot-geral"></td>
+                        id="faltosos-referidos_15-plus_masc" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" min="0" name="faltosos-referidos_15-plus_fem"
-                        id="faltosos-referidos_15-plus_fem" data-eden-group="total-15-plus tot-geral"></td>
+                        id="faltosos-referidos_15-plus_fem" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" name="faltosos-referidos_15-plus_total" id="faltosos-referidos_15-plus_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-15-plus"></td>
+                        value="0" tabindex="-1" readonly data-total="total-15-plus"></td>
                 <td><input type="number" name="faltosos-referidos_total-geral" id="faltosos-referidos_total-geral"
-                        value="0" tabindex="-1" readonly data-eden-total="tot-geral"></td>
+                        value="0" tabindex="-1" readonly data-total="tot-geral"></td>
             </tr>
 
             <!-- E2: Chamadas e Visitas Domiciliares (Contactados/encontrados) -->
-            <tr data-eden-row-label-col-index="1">
+            <tr data-row-label-col-index="1">
                 <th scope="row" class="tes-apss__row-number">E2</th>
                 <th scope="row">Nº de pacientes faltosos e abandonos contactados e/ou encontrados <span
                         class="tes-apss__period-text">durante o trimestre</span> (dos referidos no mesmo período)</th>
                 <td><input type="number" min="0" name="faltosos-contactados_0-14_masc"
-                        id="faltosos-contactados_0-14_masc" data-eden-group="total-0-14 tot-geral"></td>
+                        id="faltosos-contactados_0-14_masc" data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" min="0" name="faltosos-contactados_0-14_fem" id="faltosos-contactados_0-14_fem"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" name="faltosos-contactados_0-14_total" id="faltosos-contactados_0-14_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-0-14"></td>
+                        value="0" tabindex="-1" readonly data-total="total-0-14"></td>
                 <td><input type="number" min="0" name="faltosos-contactados_15-plus_masc"
-                        id="faltosos-contactados_15-plus_masc" data-eden-group="total-15-plus tot-geral"></td>
+                        id="faltosos-contactados_15-plus_masc" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" min="0" name="faltosos-contactados_15-plus_fem"
-                        id="faltosos-contactados_15-plus_fem" data-eden-group="total-15-plus tot-geral"></td>
+                        id="faltosos-contactados_15-plus_fem" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" name="faltosos-contactados_15-plus_total"
                         id="faltosos-contactados_15-plus_total" value="0" tabindex="-1" readonly
-                        data-eden-total="total-15-plus"></td>
+                        data-total="total-15-plus"></td>
                 <td><input type="number" name="faltosos-contactados_total-geral" id="faltosos-contactados_total-geral"
-                        value="0" tabindex="-1" readonly data-eden-total="tot-geral"></td>
+                        value="0" tabindex="-1" readonly data-total="tot-geral"></td>
             </tr>
 
             <!-- E3: Chamadas e Visitas Domiciliares (Retornaram à US) -->
-            <tr data-eden-row-label-col-index="1">
+            <tr data-row-label-col-index="1">
                 <th scope="row" class="tes-apss__row-number">E3</th>
                 <th scope="row">Nº de pacientes faltosos e abandonos que retornaram à unidade sanitária <span
                         class="tes-apss__period-text">durante o trimestre</span> (dos contactados e/ou encontrados no
                     mesmo período)</th>
                 <td><input type="number" min="0" name="faltosos-retornaram_0-14_masc" id="faltosos-retornaram_0-14_masc"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" min="0" name="faltosos-retornaram_0-14_fem" id="faltosos-retornaram_0-14_fem"
-                        data-eden-group="total-0-14 tot-geral"></td>
+                        data-group="total-0-14 tot-geral"></td>
                 <td><input type="number" name="faltosos-retornaram_0-14_total" id="faltosos-retornaram_0-14_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-0-14"></td>
+                        value="0" tabindex="-1" readonly data-total="total-0-14"></td>
                 <td><input type="number" min="0" name="faltosos-retornaram_15-plus_masc"
-                        id="faltosos-retornaram_15-plus_masc" data-eden-group="total-15-plus tot-geral"></td>
+                        id="faltosos-retornaram_15-plus_masc" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" min="0" name="faltosos-retornaram_15-plus_fem"
-                        id="faltosos-retornaram_15-plus_fem" data-eden-group="total-15-plus tot-geral"></td>
+                        id="faltosos-retornaram_15-plus_fem" data-group="total-15-plus tot-geral"></td>
                 <td><input type="number" name="faltosos-retornaram_15-plus_total" id="faltosos-retornaram_15-plus_total"
-                        value="0" tabindex="-1" readonly data-eden-total="total-15-plus"></td>
+                        value="0" tabindex="-1" readonly data-total="total-15-plus"></td>
                 <td><input type="number" name="faltosos-retornaram_total-geral" id="faltosos-retornaram_total-geral"
-                        value="0" tabindex="-1" readonly data-eden-total="tot-geral"></td>
+                        value="0" tabindex="-1" readonly data-total="tot-geral"></td>
             </tr>
         </tbody>
     </table>
@@ -269,9 +269,9 @@
         <p><strong>NOTA:</strong> Normas de preenchimento do Resumo Trimestral no verso.</p>
     </div>
 
-    <div class="eden-c-notes-editor" data-eden-js="notes-editor">
+    <div class="eden-c-notes-editor" data-js="notes-editor">
         <p id="tes-notes" class="eden-c-notes-editor__content" contenteditable="true"
-            data-eden-placeholder="Adicionar uma nota..." data-eden-js="report-notes"></p>
+            data-placeholder="Adicionar uma nota..." data-js="report-notes"></p>
     </div>
 </div>
 

@@ -41,8 +41,8 @@ export const EdenDialog = {
                 <p>${content}</p>
             </div>
             <div class="eden-c-dialog__footer">
-                <button class="eden-c-button eden-c-button--secondary eden-c-dialog__action" data-eden-internal-action="cancel">${cancelText}</button>
-                <button class="eden-c-button ${buttonModifier} eden-c-dialog__action" data-eden-internal-action="confirm">${confirmText}</button>
+                <button class="eden-c-button eden-c-button--secondary eden-c-dialog__action" data-internal-action="cancel">${cancelText}</button>
+                <button class="eden-c-button ${buttonModifier} eden-c-dialog__action" data-internal-action="confirm">${confirmText}</button>
             </div>
         `;
 
@@ -62,10 +62,10 @@ export const EdenDialog = {
 
     bindEvents() {
         this.dialog.addEventListener('click', (e) => {
-            const button = e.target.closest('[data-eden-internal-action]');
+            const button = e.target.closest('[data-internal-action]');
 
             if(button) {
-                const confirmButton = button.matches('[data-eden-internal-action="confirm"]');
+                const confirmButton = button.matches('[data-internal-action="confirm"]');
 
                 if(confirmButton) {
                     const { subject, nature, details } = this.options.eventFeedback;

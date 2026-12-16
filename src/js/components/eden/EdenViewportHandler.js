@@ -29,7 +29,7 @@ export const EdenViewportHandler = {
         });
 
         document.addEventListener('eden:balancete:rendered', () => {
-            this.rows = document.querySelectorAll('[data-eden-js="balancete-tbody"] tr');
+            this.rows = document.querySelectorAll('[data-js="balancete-tbody"] tr');
             this.initBalanceteRowObserver();
         });
     },
@@ -48,7 +48,7 @@ export const EdenViewportHandler = {
 
     updateKeyboardHeight() {
         const keyboardHeight = window.innerHeight - (window.visualViewport.height + window.visualViewport.offsetTop);
-        const toolbarHeight = document.querySelector('[data-eden-js="tes-toolbar"]').offsetHeight;
+        const toolbarHeight = document.querySelector('[data-js="tes-toolbar"]').offsetHeight;
         const hasKeyboardOpen = (window.innerHeight - window.visualViewport.height) > 60;
 
         document.documentElement.style.setProperty('--eden-sys-keyboard-height', `${keyboardHeight}px`);
@@ -58,7 +58,7 @@ export const EdenViewportHandler = {
     },
 
     updatePageContentMaxWidth() {
-        const currentTable = document.querySelector('[data-eden-js="tes-report"] table');
+        const currentTable = document.querySelector('[data-js="tes-report"] table');
 
         if (currentTable) {
             const tableWidth = currentTable.offsetWidth;

@@ -29,15 +29,15 @@ const EdenApp = {
 
     bindEvents() {
         document.addEventListener('click', (e) => {
-            const trigger = e.target.closest('[data-eden-action]');
+            const trigger = e.target.closest('[data-action]');
             if(!trigger) return;
 
-            const action = trigger.dataset.edenAction;
+            const action = trigger.dataset.action;
             const detail = {};
 
-            if(trigger.matches('[data-eden-action="page:render"]')) {
+            if(trigger.matches('[data-action="page:render"]')) {
                 e.preventDefault();
-                const pageId = trigger.dataset.edenPageId;
+                const pageId = trigger.dataset.pageId;
                 const pageTitle = trigger.textContent;
                 detail.id = pageId;
 
@@ -76,15 +76,15 @@ const EdenApp = {
             sidebar: () => {
                 const isDesktop = window.innerWidth >= 1024;
                 if (isDesktop) {
-                    document.body.classList.toggle('has-eden-sidebar-closed', !isVisible);
-                    document.body.classList.remove('has-eden-sidebar-open');
+                    document.body.classList.toggle('has-sidebar-closed', !isVisible);
+                    document.body.classList.remove('has-sidebar-open');
                     return;
                 }
-                document.body.classList.toggle('has-eden-sidebar-open', isVisible);
-                document.body.classList.remove('has-eden-sidebar-closed');
+                document.body.classList.toggle('has-sidebar-open', isVisible);
+                document.body.classList.remove('has-sidebar-closed');
             },
             toolbar: () => {
-                document.body.classList.toggle('has-eden-toolbar', isVisible);
+                document.body.classList.toggle('has-toolbar', isVisible);
             }
         };
 

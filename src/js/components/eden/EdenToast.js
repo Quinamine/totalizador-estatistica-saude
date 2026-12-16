@@ -9,7 +9,7 @@ export const EdenToast = {
 
     bindEvents() {
         this.container.addEventListener('click', (e) => {
-            const closeButton = e.target.closest('[data-eden-internal-action="toast:close"]');
+            const closeButton = e.target.closest('[data-internal-action="toast:close"]');
             if(closeButton) {
                 const toast = e.target.closest('.eden-c-toast');
                 if(toast) {
@@ -35,10 +35,10 @@ export const EdenToast = {
         toast.setAttribute('role', 'alert');
 
         toast.innerHTML = `
-            <div class="eden-c-toast__content" data-eden-js="toast-message">${message}</div>
+            <div class="eden-c-toast__content" data-js="toast-message">${message}</div>
             <button 
                 class="eden-c-button eden-c-toast__close" 
-                data-eden-internal-action="toast:close" 
+                data-internal-action="toast:close" 
                 aria-label="Fechar">
                     &times;
             </button>
@@ -52,7 +52,7 @@ export const EdenToast = {
     handleDuplication(message) {
         const existingToasts = Array.from(this.container.children);
         const duplicate = existingToasts.find(toast => {
-            return toast.querySelector('[data-eden-js="toast-message"]').innerText === message;
+            return toast.querySelector('[data-js="toast-message"]').innerText === message;
         });
 
         if (duplicate) {
@@ -69,8 +69,8 @@ export const EdenToast = {
     },
 
     setTimer(toast, duration) {
-        const id = toast.dataset.edenToastId || (Date.now() + Math.random());
-        toast.dataset.edenToastId = id;
+        const id = toast.dataset.toastId || (Date.now() + Math.random());
+        toast.dataset.toastId = id;
 
         if (this.timers[id]) {
             clearTimeout(this.timers[id]);
@@ -85,7 +85,7 @@ export const EdenToast = {
     dismiss(toast) {
         if (toast.classList.contains('eden-c-toast--exit')) return;
         
-        const id = toast.dataset.edenToastId;
+        const id = toast.dataset.toastId;
         if (this.timers[id]) {
             clearTimeout(this.timers[id]);
             delete this.timers[id];

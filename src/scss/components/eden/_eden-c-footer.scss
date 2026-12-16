@@ -16,7 +16,7 @@
         --_footer-safe-clearance: var(--eden-sys-space-200);
     }
     
-    .has-eden-toolbar & {
+    .has-toolbar & {
         --_footer-safe-clearance: 9.75rem; // 156px
 
          @include tablet {

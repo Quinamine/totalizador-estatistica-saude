@@ -23,14 +23,14 @@ body {
         grid-template-areas: "sidebar header" "sidebar main" "sidebar footer";
         transition: grid-template-columns var(--eden-sys-duration-slow) var(--eden-sys-motion-fluid);
 
-        &.has-eden-sidebar-closed {
+        &.has-sidebar-closed {
             grid-template-columns: 0 1fr;
 
             --_sidebar-width: 0px;
         }
     }
 
-    &.has-eden-sidebar-open {
+    &.has-sidebar-open {
         overflow: hidden;
 
         @include desktop {
@@ -78,7 +78,7 @@ main {
         display: block;  
     }
 
-    .has-eden-sidebar-open & {
+    .has-sidebar-open & {
         display: block;
 
         @include desktop {

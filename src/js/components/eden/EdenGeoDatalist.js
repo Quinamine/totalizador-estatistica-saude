@@ -11,7 +11,7 @@ export const EdenGeoDatalist = {
     },
 
     cacheElements() {
-        this.contentArea = document.querySelector('[data-eden-js="content-area"]');
+        this.contentArea = document.querySelector('[data-js="content-area"]');
     },
 
     bindEvents() {

@@ -9,8 +9,8 @@ export const EdenSidebar = {
     },
 
     cacheElements() {
-        this.container = document.querySelector('[data-eden-js="sidebar"]');
-        this.nav = this.container.querySelector('[data-eden-js="sidebar-nav"]');
+        this.container = document.querySelector('[data-js="sidebar"]');
+        this.nav = this.container.querySelector('[data-js="sidebar-nav"]');
     },
 
     bindEvents() {
@@ -20,7 +20,7 @@ export const EdenSidebar = {
         });
 
         this.container.addEventListener('click', (e) => {
-            const accordionTrigger = e.target.closest('[data-eden-internal-action="sidebar-accordion:toggle"]');
+            const accordionTrigger = e.target.closest('[data-internal-action="sidebar-accordion:toggle"]');
             if (accordionTrigger) {
                 const accordion = accordionTrigger.parentElement;
                 this.toggleAccordion(accordion);
@@ -28,7 +28,7 @@ export const EdenSidebar = {
 
             const isMobile = window.innerWidth < 1024;
             if(isMobile) {
-                const closeTrigger = e.target.closest('[data-eden-action="page:render"]');
+                const closeTrigger = e.target.closest('[data-action="page:render"]');
                 if (closeTrigger) {
                     this.requestVisibility('close');
                 }

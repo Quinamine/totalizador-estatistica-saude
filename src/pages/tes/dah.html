@@ -1,4 +1,4 @@
-<div class="eden-c-page eden-c-page--portrait tes-dah" data-eden-js="tes-report">
+<div class="eden-c-page eden-c-page--portrait tes-dah" data-js="tes-report">
     <header class="tes-dah__header">
         <div class="tes-dah__header-row">
             <figure class="tes-c-gov">
@@ -39,7 +39,7 @@
     </header>
 
     <!-- Bloco 1 (Linhas 0 a 5) -->
-    <table class="eden-c-table" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-row-label-col-index="1">
         <colgroup>
             <col style="width: 30px">
             <col style="width: 400px">
@@ -52,20 +52,20 @@
                 <th colspan="2" rowspan="2" class="eden-u-border-none"><strong>Nota: Aplicável para todas as US (com e
                         sem sistemas electrónicos)</strong></th>
                 <th rowspan="2" class="eden-u-cell-spacer eden-u-border-none"></th>
-                <th scope="col" rowspan="2" data-eden-col-label="c1">&lt;5 anos</th>
-                <th scope="col" rowspan="2" data-eden-col-label="c2">5-9</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c3 c4">10-14</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c5 c6">15-19</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c7 c8">20+</th>
+                <th scope="col" rowspan="2" data-col-label="c1">&lt;5 anos</th>
+                <th scope="col" rowspan="2" data-col-label="c2">5-9</th>
+                <th scope="colgroup" colspan="2" data-col-label="c3 c4">10-14</th>
+                <th scope="colgroup" colspan="2" data-col-label="c5 c6">15-19</th>
+                <th scope="colgroup" colspan="2" data-col-label="c7 c8">20+</th>
                 <th scope="col" rowspan="2">Total</th>
             </tr>
             <tr>
-                <th scope="col" data-eden-complementary-label="c3">M</th>
-                <th scope="col" data-eden-complementary-label="c4">F</th>
-                <th scope="col" data-eden-complementary-label="c5">M</th>
-                <th scope="col" data-eden-complementary-label="c6">F</th>
-                <th scope="col" data-eden-complementary-label="c7">M</th>
-                <th scope="col" data-eden-complementary-label="c8">F</th>
+                <th scope="col" data-complementary-label="c3">M</th>
+                <th scope="col" data-complementary-label="c4">F</th>
+                <th scope="col" data-complementary-label="c5">M</th>
+                <th scope="col" data-complementary-label="c6">F</th>
+                <th scope="col" data-complementary-label="c7">M</th>
+                <th scope="col" data-complementary-label="c8">F</th>
             </tr>
         </thead>
         <tbody>
@@ -75,23 +75,23 @@
                 <th scope="row">Número total de activos com DAH em TARV, até o fim do mês anterior</th>
                 <td rowspan="6" class="eden-u-cell-spacer eden-u-border-none"></td>
                 <td><input type="number" min="0" name="activos-dah-mes-anterior_lt-5" id="activos-dah-mes-anterior_lt-5"
-                        data-eden-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-dah-mes-anterior_5-9" id="activos-dah-mes-anterior_5-9"
-                        data-eden-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-dah-mes-anterior_10-14_m"
-                        id="activos-dah-mes-anterior_10-14_m" data-eden-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
+                        id="activos-dah-mes-anterior_10-14_m" data-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-dah-mes-anterior_10-14_f"
-                        id="activos-dah-mes-anterior_10-14_f" data-eden-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
+                        id="activos-dah-mes-anterior_10-14_f" data-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-dah-mes-anterior_15-19_m"
-                        id="activos-dah-mes-anterior_15-19_m" data-eden-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
+                        id="activos-dah-mes-anterior_15-19_m" data-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-dah-mes-anterior_15-19_f"
-                        id="activos-dah-mes-anterior_15-19_f" data-eden-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
+                        id="activos-dah-mes-anterior_15-19_f" data-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-dah-mes-anterior_20-plus_m"
-                        id="activos-dah-mes-anterior_20-plus_m" data-eden-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
+                        id="activos-dah-mes-anterior_20-plus_m" data-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-dah-mes-anterior_20-plus_f"
-                        id="activos-dah-mes-anterior_20-plus_f" data-eden-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
+                        id="activos-dah-mes-anterior_20-plus_f" data-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
                 <td><input type="number" name="activos-dah-mes-anterior_total" id="activos-dah-mes-anterior_total"
-                        value="0" tabindex="-1" readonly="readonly" data-eden-total="total"></td>
+                        value="0" tabindex="-1" readonly="readonly" data-total="total"></td>
             </tr>
             <!-- Linha 1 -->
             <tr>
@@ -99,23 +99,23 @@
                 <th scope="row">Número de utentes novos inícios em TARV que iniciaram seguimento para Doença Avançada
                     por HIV durante o mês</th>
                 <td><input type="number" min="0" name="inicios-tarv-seg-dah_lt-5" id="inicios-tarv-seg-dah_lt-5"
-                        data-eden-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="inicios-tarv-seg-dah_5-9" id="inicios-tarv-seg-dah_5-9"
-                        data-eden-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="inicios-tarv-seg-dah_10-14_m" id="inicios-tarv-seg-dah_10-14_m"
-                        data-eden-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="inicios-tarv-seg-dah_10-14_f" id="inicios-tarv-seg-dah_10-14_f"
-                        data-eden-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="inicios-tarv-seg-dah_15-19_m" id="inicios-tarv-seg-dah_15-19_m"
-                        data-eden-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="inicios-tarv-seg-dah_15-19_f" id="inicios-tarv-seg-dah_15-19_f"
-                        data-eden-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="inicios-tarv-seg-dah_20-plus_m"
-                        id="inicios-tarv-seg-dah_20-plus_m" data-eden-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
+                        id="inicios-tarv-seg-dah_20-plus_m" data-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="inicios-tarv-seg-dah_20-plus_f"
-                        id="inicios-tarv-seg-dah_20-plus_f" data-eden-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
+                        id="inicios-tarv-seg-dah_20-plus_f" data-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
                 <td><input type="number" name="inicios-tarv-seg-dah_total" id="inicios-tarv-seg-dah_total" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total"></td>
+                        tabindex="-1" readonly="readonly" data-total="total"></td>
             </tr>
             <!-- Linha 2 -->
             <tr>
@@ -123,23 +123,23 @@
                 <th scope="row">Número de utentes reinícios em TARV que iniciaram seguimento para Doença Avançada por
                     HIV durante o mês</th>
                 <td><input type="number" min="0" name="reinicios-tarv-seg-dah_lt-5" id="reinicios-tarv-seg-dah_lt-5"
-                        data-eden-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="reinicios-tarv-seg-dah_5-9" id="reinicios-tarv-seg-dah_5-9"
-                        data-eden-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="reinicios-tarv-seg-dah_10-14_m"
-                        id="reinicios-tarv-seg-dah_10-14_m" data-eden-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
+                        id="reinicios-tarv-seg-dah_10-14_m" data-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="reinicios-tarv-seg-dah_10-14_f"
-                        id="reinicios-tarv-seg-dah_10-14_f" data-eden-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
+                        id="reinicios-tarv-seg-dah_10-14_f" data-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="reinicios-tarv-seg-dah_15-19_m"
-                        id="reinicios-tarv-seg-dah_15-19_m" data-eden-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
+                        id="reinicios-tarv-seg-dah_15-19_m" data-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="reinicios-tarv-seg-dah_15-19_f"
-                        id="reinicios-tarv-seg-dah_15-19_f" data-eden-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
+                        id="reinicios-tarv-seg-dah_15-19_f" data-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="reinicios-tarv-seg-dah_20-plus_m"
-                        id="reinicios-tarv-seg-dah_20-plus_m" data-eden-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
+                        id="reinicios-tarv-seg-dah_20-plus_m" data-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="reinicios-tarv-seg-dah_20-plus_f"
-                        id="reinicios-tarv-seg-dah_20-plus_f" data-eden-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
+                        id="reinicios-tarv-seg-dah_20-plus_f" data-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
                 <td><input type="number" name="reinicios-tarv-seg-dah_total" id="reinicios-tarv-seg-dah_total" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total"></td>
+                        tabindex="-1" readonly="readonly" data-total="total"></td>
             </tr>
             <!-- Linha 3 -->
             <tr>
@@ -147,23 +147,23 @@
                 <th scope="row">Número de utentes activos em TARV que iniciaram seguimento para Doença Avançada por HIV
                     durante o mês</th>
                 <td><input type="number" min="0" name="activos-tarv-seg-dah_lt-5" id="activos-tarv-seg-dah_lt-5"
-                        data-eden-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-tarv-seg-dah_5-9" id="activos-tarv-seg-dah_5-9"
-                        data-eden-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-tarv-seg-dah_10-14_m" id="activos-tarv-seg-dah_10-14_m"
-                        data-eden-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-tarv-seg-dah_10-14_f" id="activos-tarv-seg-dah_10-14_f"
-                        data-eden-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-tarv-seg-dah_15-19_m" id="activos-tarv-seg-dah_15-19_m"
-                        data-eden-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-tarv-seg-dah_15-19_f" id="activos-tarv-seg-dah_15-19_f"
-                        data-eden-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-tarv-seg-dah_20-plus_m"
-                        id="activos-tarv-seg-dah_20-plus_m" data-eden-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
+                        id="activos-tarv-seg-dah_20-plus_m" data-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="activos-tarv-seg-dah_20-plus_f"
-                        id="activos-tarv-seg-dah_20-plus_f" data-eden-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
+                        id="activos-tarv-seg-dah_20-plus_f" data-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
                 <td><input type="number" name="activos-tarv-seg-dah_total" id="activos-tarv-seg-dah_total" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total"></td>
+                        tabindex="-1" readonly="readonly" data-total="total"></td>
             </tr>
             <!-- Linha 4 -->
             <tr>
@@ -171,72 +171,72 @@
                 <th scope="row">Número de utentes em seguimento para Doença Avançada que sairam da abordagem durante o
                     mês por qualquer motivo (saída por alta, óbito, transferido, suspenso, abandono)</th>
                 <td><input type="number" min="0" name="saidas-dah_lt-5" id="saidas-dah_lt-5"
-                        data-eden-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_lt-5 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="saidas-dah_5-9" id="saidas-dah_5-9"
-                        data-eden-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_5-9 sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="saidas-dah_10-14_m" id="saidas-dah_10-14_m"
-                        data-eden-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_10-14-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="saidas-dah_10-14_f" id="saidas-dah_10-14_f"
-                        data-eden-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_10-14-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="saidas-dah_15-19_m" id="saidas-dah_15-19_m"
-                        data-eden-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_15-19-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="saidas-dah_15-19_f" id="saidas-dah_15-19_f"
-                        data-eden-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_15-19-f sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="saidas-dah_20-plus_m" id="saidas-dah_20-plus_m"
-                        data-eden-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_20-plus-m sec1_tot-seg_total"></td>
                 <td><input type="number" min="0" name="saidas-dah_20-plus_f" id="saidas-dah_20-plus_f"
-                        data-eden-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
+                        data-group="total sec1_tot-seg_20-plus-f sec1_tot-seg_total"></td>
                 <td><input type="number" name="saidas-dah_total" id="saidas-dah_total" value="0" tabindex="-1"
-                        readonly="readonly" data-eden-total="total"></td>
+                        readonly="readonly" data-total="total"></td>
             </tr>
             <!-- Linha 5  -->
             <tr>
                 <th scope="row" class="tes-dah__row-number">5</th>
                 <th scope="row">Número total de utentes em seguimento para Doença Avançada por HIV durante o mês</th>
                 <td><input type="number" name="tot-utentes-seg-dah_lt-5" id="tot-utentes-seg-dah_lt-5" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-initial="activos-dah-mes-anterior_lt-5"
-                        data-eden-additions="inicios-tarv-seg-dah_lt-5 reinicios-tarv-seg-dah_lt-5 activos-tarv-seg-dah_lt-5"
-                        data-eden-deduction="saidas-dah_lt-5" data-eden-total="sec1_tot-seg_lt-5"></td>
+                        tabindex="-1" readonly="readonly" data-initial="activos-dah-mes-anterior_lt-5"
+                        data-additions="inicios-tarv-seg-dah_lt-5 reinicios-tarv-seg-dah_lt-5 activos-tarv-seg-dah_lt-5"
+                        data-deduction="saidas-dah_lt-5" data-total="sec1_tot-seg_lt-5"></td>
                 <td><input type="number" name="tot-utentes-seg-dah_5-9" id="tot-utentes-seg-dah_5-9" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-initial="activos-dah-mes-anterior_5-9"
-                        data-eden-additions="inicios-tarv-seg-dah_5-9 reinicios-tarv-seg-dah_5-9 activos-tarv-seg-dah_5-9"
-                        data-eden-deduction="saidas-dah_5-9" data-eden-total="sec1_tot-seg_5-9"></td>
+                        tabindex="-1" readonly="readonly" data-initial="activos-dah-mes-anterior_5-9"
+                        data-additions="inicios-tarv-seg-dah_5-9 reinicios-tarv-seg-dah_5-9 activos-tarv-seg-dah_5-9"
+                        data-deduction="saidas-dah_5-9" data-total="sec1_tot-seg_5-9"></td>
                 <td><input type="number" name="tot-utentes-seg-dah_10-14_m" id="tot-utentes-seg-dah_10-14_m" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-initial="activos-dah-mes-anterior_10-14_m"
-                        data-eden-additions="inicios-tarv-seg-dah_10-14_m reinicios-tarv-seg-dah_10-14_m activos-tarv-seg-dah_10-14_m"
-                        data-eden-deduction="saidas-dah_10-14_m" data-eden-total="sec1_tot-seg_10-14-m"></td>
+                        tabindex="-1" readonly="readonly" data-initial="activos-dah-mes-anterior_10-14_m"
+                        data-additions="inicios-tarv-seg-dah_10-14_m reinicios-tarv-seg-dah_10-14_m activos-tarv-seg-dah_10-14_m"
+                        data-deduction="saidas-dah_10-14_m" data-total="sec1_tot-seg_10-14-m"></td>
                 <td><input type="number" name="tot-utentes-seg-dah_10-14_f" id="tot-utentes-seg-dah_10-14_f" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-initial="activos-dah-mes-anterior_10-14_f"
-                        data-eden-additions="inicios-tarv-seg-dah_10-14_f reinicios-tarv-seg-dah_10-14_f activos-tarv-seg-dah_10-14_f"
-                        data-eden-deduction="saidas-dah_10-14_f" data-eden-total="sec1_tot-seg_10-14-f"></td>
+                        tabindex="-1" readonly="readonly" data-initial="activos-dah-mes-anterior_10-14_f"
+                        data-additions="inicios-tarv-seg-dah_10-14_f reinicios-tarv-seg-dah_10-14_f activos-tarv-seg-dah_10-14_f"
+                        data-deduction="saidas-dah_10-14_f" data-total="sec1_tot-seg_10-14-f"></td>
                 <td><input type="number" name="tot-utentes-seg-dah_15-19_m" id="tot-utentes-seg-dah_15-19_m" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-initial="activos-dah-mes-anterior_15-19_m"
-                        data-eden-additions="inicios-tarv-seg-dah_15-19_m reinicios-tarv-seg-dah_15-19_m activos-tarv-seg-dah_15-19_m"
-                        data-eden-deduction="saidas-dah_15-19_m" data-eden-total="sec1_tot-seg_15-19-m"></td>
+                        tabindex="-1" readonly="readonly" data-initial="activos-dah-mes-anterior_15-19_m"
+                        data-additions="inicios-tarv-seg-dah_15-19_m reinicios-tarv-seg-dah_15-19_m activos-tarv-seg-dah_15-19_m"
+                        data-deduction="saidas-dah_15-19_m" data-total="sec1_tot-seg_15-19-m"></td>
                 <td><input type="number" name="tot-utentes-seg-dah_15-19_f" id="tot-utentes-seg-dah_15-19_f" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-initial="activos-dah-mes-anterior_15-19_f"
-                        data-eden-additions="inicios-tarv-seg-dah_15-19_f reinicios-tarv-seg-dah_15-19_f activos-tarv-seg-dah_15-19_f"
-                        data-eden-deduction="saidas-dah_15-19_f" data-eden-total="sec1_tot-seg_15-19-f"></td>
+                        tabindex="-1" readonly="readonly" data-initial="activos-dah-mes-anterior_15-19_f"
+                        data-additions="inicios-tarv-seg-dah_15-19_f reinicios-tarv-seg-dah_15-19_f activos-tarv-seg-dah_15-19_f"
+                        data-deduction="saidas-dah_15-19_f" data-total="sec1_tot-seg_15-19-f"></td>
                 <td><input type="number" name="tot-utentes-seg-dah_20-plus_m" id="tot-utentes-seg-dah_20-plus_m"
                         value="0" tabindex="-1" readonly="readonly"
-                        data-eden-initial="activos-dah-mes-anterior_20-plus_m"
-                        data-eden-additions="inicios-tarv-seg-dah_20-plus_m reinicios-tarv-seg-dah_20-plus_m activos-tarv-seg-dah_20-plus_m"
-                        data-eden-deduction="saidas-dah_20-plus_m" data-eden-total="sec1_tot-seg_20-plus-m"></td>
+                        data-initial="activos-dah-mes-anterior_20-plus_m"
+                        data-additions="inicios-tarv-seg-dah_20-plus_m reinicios-tarv-seg-dah_20-plus_m activos-tarv-seg-dah_20-plus_m"
+                        data-deduction="saidas-dah_20-plus_m" data-total="sec1_tot-seg_20-plus-m"></td>
                 <td><input type="number" name="tot-utentes-seg-dah_20-plus_f" id="tot-utentes-seg-dah_20-plus_f"
                         value="0" tabindex="-1" readonly="readonly"
-                        data-eden-initial="activos-dah-mes-anterior_20-plus_f"
-                        data-eden-additions="inicios-tarv-seg-dah_20-plus_f reinicios-tarv-seg-dah_20-plus_f activos-tarv-seg-dah_20-plus_f"
-                        data-eden-deduction="saidas-dah_20-plus_f" data-eden-total="sec1_tot-seg_20-plus-f"></td>
+                        data-initial="activos-dah-mes-anterior_20-plus_f"
+                        data-additions="inicios-tarv-seg-dah_20-plus_f reinicios-tarv-seg-dah_20-plus_f activos-tarv-seg-dah_20-plus_f"
+                        data-deduction="saidas-dah_20-plus_f" data-total="sec1_tot-seg_20-plus-f"></td>
                 <td><input type="number" name="tot-utentes-seg-dah_total" id="tot-utentes-seg-dah_total" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-initial="activos-dah-mes-anterior_total"
-                        data-eden-additions="inicios-tarv-seg-dah_total reinicios-tarv-seg-dah_total activos-tarv-seg-dah_total"
-                        data-eden-deduction="saidas-dah_total" data-eden-total="sec1_tot-seg_total"></td>
+                        tabindex="-1" readonly="readonly" data-initial="activos-dah-mes-anterior_total"
+                        data-additions="inicios-tarv-seg-dah_total reinicios-tarv-seg-dah_total activos-tarv-seg-dah_total"
+                        data-deduction="saidas-dah_total" data-total="sec1_tot-seg_total"></td>
             </tr>
         </tbody>
     </table>
 
     <!-- Bloco 2 (Linhas 6 e 7) -->
-    <table class="eden-c-table" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-row-label-col-index="1">
         <colgroup>
             <col style="width: 30px">
             <col style="width: 150px">
@@ -250,20 +250,20 @@
                 <th colspan="3" rowspan="2" class="eden-u-border-none"><strong>Nota: Indicador 6 - 7 são reportados
                         somente nas US com um sistema electrónico de seguimento de pacientes</strong></th>
                 <th rowspan="2" class="eden-u-cell-spacer eden-u-border-none"></th>
-                <th scope="col" rowspan="2" data-eden-col-label="c1">&lt;5 anos</th>
-                <th scope="col" rowspan="2" data-eden-col-label="c2">5-9</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c3 c4">10-14</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c5 c6">15-19</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c7 c8">20+</th>
+                <th scope="col" rowspan="2" data-col-label="c1">&lt;5 anos</th>
+                <th scope="col" rowspan="2" data-col-label="c2">5-9</th>
+                <th scope="colgroup" colspan="2" data-col-label="c3 c4">10-14</th>
+                <th scope="colgroup" colspan="2" data-col-label="c5 c6">15-19</th>
+                <th scope="colgroup" colspan="2" data-col-label="c7 c8">20+</th>
                 <th scope="col" rowspan="2">Total</th>
             </tr>
             <tr>
-                <th scope="col" data-eden-complementary-label="c3">M</th>
-                <th scope="col" data-eden-complementary-label="c4">F</th>
-                <th scope="col" data-eden-complementary-label="c5">M</th>
-                <th scope="col" data-eden-complementary-label="c6">F</th>
-                <th scope="col" data-eden-complementary-label="c7">M</th>
-                <th scope="col" data-eden-complementary-label="c8">F</th>
+                <th scope="col" data-complementary-label="c3">M</th>
+                <th scope="col" data-complementary-label="c4">F</th>
+                <th scope="col" data-complementary-label="c5">M</th>
+                <th scope="col" data-complementary-label="c6">F</th>
+                <th scope="col" data-complementary-label="c7">M</th>
+                <th scope="col" data-complementary-label="c8">F</th>
             </tr>
         </thead>
         <tbody>
@@ -274,51 +274,51 @@
                 <th scope="row">Número total de óbitos nos utentes com diagnóstico de Doença Avançada no coorte</th>
                 <td rowspan="6" class="eden-u-cell-spacer eden-u-border-none"></td>
                 <td><input type="number" min="0" name="coorte-6m_obitos-dah_lt-5" id="coorte-6m_obitos-dah_lt-5"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m_obitos-dah_5-9" id="coorte-6m_obitos-dah_5-9"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m_obitos-dah_10-14_m" id="coorte-6m_obitos-dah_10-14_m"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m_obitos-dah_10-14_f" id="coorte-6m_obitos-dah_10-14_f"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m_obitos-dah_15-19_m" id="coorte-6m_obitos-dah_15-19_m"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m_obitos-dah_15-19_f" id="coorte-6m_obitos-dah_15-19_f"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m_obitos-dah_20-plus_m"
-                        id="coorte-6m_obitos-dah_20-plus_m" data-eden-group="total"></td>
+                        id="coorte-6m_obitos-dah_20-plus_m" data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m_obitos-dah_20-plus_f"
-                        id="coorte-6m_obitos-dah_20-plus_f" data-eden-group="total"></td>
+                        id="coorte-6m_obitos-dah_20-plus_f" data-group="total"></td>
                 <td><input type="number" name="coorte-6m_obitos-dah_total" id="coorte-6m_obitos-dah_total" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total"></td>
+                        tabindex="-1" readonly="readonly" data-total="total"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">7</th>
                 <th scope="row">Número total de novos inscritos em seguimento de DAH no coorte</th>
                 <td><input type="number" min="0" name="coorte-6m-novos-dah_lt-5" id="coorte-6m-novos-dah_lt-5"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m-novos-dah_5-9" id="coorte-6m-novos-dah_5-9"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m-novos-dah_10-14_m" id="coorte-6m-novos-dah_10-14_m"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m-novos-dah_10-14_f" id="coorte-6m-novos-dah_10-14_f"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m-novos-dah_15-19_m" id="coorte-6m-novos-dah_15-19_m"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m-novos-dah_15-19_f" id="coorte-6m-novos-dah_15-19_f"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m-novos-dah_20-plus_m" id="coorte-6m-novos-dah_20-plus_m"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" min="0" name="coorte-6m-novos-dah_20-plus_f" id="coorte-6m-novos-dah_20-plus_f"
-                        data-eden-group="total"></td>
+                        data-group="total"></td>
                 <td><input type="number" name="coorte-6m-novos-dah_total" id="coorte-6m-novos-dah_total" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total"></td>
+                        tabindex="-1" readonly="readonly" data-total="total"></td>
             </tr>
         </tbody>
     </table>
 
     <!-- Bloco 3 (Linhas 8 e 19) -->
-    <table class="eden-c-table" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-row-label-col-index="1">
         <colgroup>
             <col style="width: 30px">
             <col style="width: 400px">
@@ -333,21 +333,21 @@
                 <th colspan="2" rowspan="2" class="eden-u-border-none"><strong>Nota: Indicador 8 - 19 são reportados
                         somente nas US com um sistema electrónico de seguimento de pacientes</strong></th>
                 <th rowspan="2" class="eden-u-cell-spacer eden-u-border-none"></th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c1 c2">Novos inícios de TARV</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c3 c4">Reinícios de TARV</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c5 c6">Activos em TARV</th>
-                <th scope="col" rowspan="2" class="eden-u-padding-none" data-eden-col-label="c7"><span class="eden-u-text-vertical">Mulheres
+                <th scope="colgroup" colspan="2" data-col-label="c1 c2">Novos inícios de TARV</th>
+                <th scope="colgroup" colspan="2" data-col-label="c3 c4">Reinícios de TARV</th>
+                <th scope="colgroup" colspan="2" data-col-label="c5 c6">Activos em TARV</th>
+                <th scope="col" rowspan="2" class="eden-u-padding-none" data-col-label="c7"><span class="eden-u-text-vertical">Mulheres
                         grávidas HIV+</span></th>
                 <th rowspan="2" class="eden-u-cell-spacer eden-u-border-none"></th>
                 <th scope="colgroup" colspan="2">Total em Seguimento de DAH</th>
             </tr>
             <tr>
-                <th scope="col" data-eden-complementary-label="c1">&lt;15 anos</th>
-                <th scope="col" data-eden-complementary-label="c2">15+ anos</th>
-                <th scope="col" data-eden-complementary-label="c3">&lt;15 anos</th>
-                <th scope="col" data-eden-complementary-label="c4">15+ anos</th>
-                <th scope="col" data-eden-complementary-label="c5">&lt;15 anos</th>
-                <th scope="col" data-eden-complementary-label="c6">15+ anos</th>
+                <th scope="col" data-complementary-label="c1">&lt;15 anos</th>
+                <th scope="col" data-complementary-label="c2">15+ anos</th>
+                <th scope="col" data-complementary-label="c3">&lt;15 anos</th>
+                <th scope="col" data-complementary-label="c4">15+ anos</th>
+                <th scope="col" data-complementary-label="c5">&lt;15 anos</th>
+                <th scope="col" data-complementary-label="c6">15+ anos</th>
                 <th scope="col">&lt;15 anos</th>
                 <th scope="col">15+ anos</th>
             </tr>
@@ -399,224 +399,224 @@
                 <th scope="row" class="tes-dah__row-number">10</th>
                 <th scope="row">Número de utentes com resultado de CD4 baixo*</th>
                 <td><input type="number" min="0" name="cd4-baixo_inicios-tarv_lt-15" id="cd4-baixo_inicios-tarv_lt-15"
-                        data-eden-group="total-lt-15"></td>
+                        data-group="total-lt-15"></td>
                 <td><input type="number" min="0" name="cd4-baixo_inicios-tarv_15-plus"
-                        id="cd4-baixo_inicios-tarv_15-plus" data-eden-group="total-15-plus"></td>
+                        id="cd4-baixo_inicios-tarv_15-plus" data-group="total-15-plus"></td>
                 <td><input type="number" min="0" name="cd4-baixo_reinicios-tarv_lt-15"
-                        id="cd4-baixo_reinicios-tarv_lt-15" data-eden-group="total-lt-15"></td>
+                        id="cd4-baixo_reinicios-tarv_lt-15" data-group="total-lt-15"></td>
                 <td><input type="number" min="0" name="cd4-baixo_reinicios-tarv_15-plus"
-                        id="cd4-baixo_reinicios-tarv_15-plus" data-eden-group="total-15-plus"></td>
+                        id="cd4-baixo_reinicios-tarv_15-plus" data-group="total-15-plus"></td>
                 <td><input type="number" min="0" name="cd4-baixo_activos-tarv_lt-15" id="cd4-baixo_activos-tarv_lt-15"
-                        data-eden-group="total-lt-15"></td>
+                        data-group="total-lt-15"></td>
                 <td><input type="number" min="0" name="cd4-baixo_activos-tarv_15-plus"
-                        id="cd4-baixo_activos-tarv_15-plus" data-eden-group="total-15-plus"></td>
+                        id="cd4-baixo_activos-tarv_15-plus" data-group="total-15-plus"></td>
                 <td><input type="number" min="0" name="cd4-baixo_gravidas-hiv-pos" id="cd4-baixo_gravidas-hiv-pos"></td>
                 <td><input type="number" name="cd4-baixo_total-lt-15" id="cd4-baixo_total-lt-15" value="0" tabindex="-1"
-                        readonly="readonly" data-eden-total="total-lt-15"></td>
+                        readonly="readonly" data-total="total-lt-15"></td>
                 <td><input type="number" name="cd4-baixo_total-15-plus" id="cd4-baixo_total-15-plus" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total-15-plus"></td>
+                        tabindex="-1" readonly="readonly" data-total="total-15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">11</th>
                 <th scope="row">Número de utentes elegíveis a pedido de TB-LAM com resultado de TB-LAM durante o mês
                 </th>
                 <td><input type="number" min="0" name="tb-lam_inicios-tarv_lt-15" id="tb-lam_inicios-tarv_lt-15"
-                        data-eden-group="total_lt-15"></td>
+                        data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="tb-lam_inicios-tarv_15-plus" id="tb-lam_inicios-tarv_15-plus"
-                        data-eden-group="total_15-plus"></td>
+                        data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="tb-lam_reinicios-tarv_lt-15" id="tb-lam_reinicios-tarv_lt-15"
-                        data-eden-group="total_lt-15"></td>
+                        data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="tb-lam_reinicios-tarv_15-plus" id="tb-lam_reinicios-tarv_15-plus"
-                        data-eden-group="total_15-plus"></td>
+                        data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="tb-lam_activos-tarv_lt-15" id="tb-lam_activos-tarv_lt-15"
-                        data-eden-group="total_lt-15"></td>
+                        data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="tb-lam_activos-tarv_15-plus" id="tb-lam_activos-tarv_15-plus"
-                        data-eden-group="total_15-plus"></td>
+                        data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="tb-lam_gravidas-hiv-pos" id="tb-lam_gravidas-hiv-pos"></td>
                 <td><input type="number" name="tb-lam_total_lt-15" id="tb-lam_total_lt-15" value="0" tabindex="-1"
-                        readonly="readonly" data-eden-total="total_lt-15"></td>
+                        readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="tb-lam_total_15-plus" id="tb-lam_total_15-plus" value="0" tabindex="-1"
-                        readonly="readonly" data-eden-total="total_15-plus"></td>
+                        readonly="readonly" data-total="total_15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">12</th>
                 <th scope="row">Número de utentes com resultado de TB-LAM positivo durante o mês</th>
                 <td><input type="number" min="0" name="tb-lam-pos_inicios-tarv_lt-15" id="tb-lam-pos_inicios-tarv_lt-15"
-                        data-eden-group="total_lt-15"></td>
+                        data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="tb-lam-pos_inicios-tarv_15-plus"
-                        id="tb-lam-pos_inicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="tb-lam-pos_inicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="tb-lam-pos_reinicios-tarv_lt-15"
-                        id="tb-lam-pos_reinicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="tb-lam-pos_reinicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="tb-lam-pos_reinicios-tarv_15-plus"
-                        id="tb-lam-pos_reinicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="tb-lam-pos_reinicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="tb-lam-pos_activos-tarv_lt-15" id="tb-lam-pos_activos-tarv_lt-15"
-                        data-eden-group="total_lt-15"></td>
+                        data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="tb-lam-pos_activos-tarv_15-plus"
-                        id="tb-lam-pos_activos-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="tb-lam-pos_activos-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="tb-lam-pos_gravidas-hiv-pos" id="tb-lam-pos_gravidas-hiv-pos">
                 </td>
                 <td><input type="number" name="tb-lam-pos_total_lt-15" id="tb-lam-pos_total_lt-15" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_lt-15"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="tb-lam-pos_total_15-plus" id="tb-lam-pos_total_15-plus" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_15-plus"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">13</th>
                 <th scope="row">Número de utentes com CD4 baixo* com resultado de CrAg sérico durante o mês</th>
                 <td><input type="number" min="0" name="crag-serico_inicios-tarv_lt-15"
-                        id="crag-serico_inicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="crag-serico_inicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-serico_inicios-tarv_15-plus"
-                        id="crag-serico_inicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="crag-serico_inicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-serico_reinicios-tarv_lt-15"
-                        id="crag-serico_reinicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="crag-serico_reinicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-serico_reinicios-tarv_15-plus"
-                        id="crag-serico_reinicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="crag-serico_reinicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-serico_activos-tarv_lt-15"
-                        id="crag-serico_activos-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="crag-serico_activos-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-serico_activos-tarv_15-plus"
-                        id="crag-serico_activos-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="crag-serico_activos-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-serico_gravidas-hiv-pos" id="crag-serico_gravidas-hiv-pos">
                 </td>
                 <td><input type="number" name="crag-serico_total_lt-15" id="crag-serico_total_lt-15" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_lt-15"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="crag-serico_total_15-plus" id="crag-serico_total_15-plus" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_15-plus"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">14</th>
                 <th scope="row">Número de utentes com CD4 baixo* com resultado de CrAg sérico positivo durante o mês
                 </th>
                 <td><input type="number" min="0" name="crag-serico-pos_inicios-tarv_lt-15"
-                        id="crag-serico-pos_inicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="crag-serico-pos_inicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-serico-pos_inicios-tarv_15-plus"
-                        id="crag-serico-pos_inicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="crag-serico-pos_inicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-serico-pos_reinicios-tarv_lt-15"
-                        id="crag-serico-pos_reinicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="crag-serico-pos_reinicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-serico-pos_reinicios-tarv_15-plus"
-                        id="crag-serico-pos_reinicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="crag-serico-pos_reinicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-serico-pos_activos-tarv_lt-15"
-                        id="crag-serico-pos_activos-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="crag-serico-pos_activos-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-serico-pos_activos-tarv_15-plus"
-                        id="crag-serico-pos_activos-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="crag-serico-pos_activos-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-serico-pos_gravidas-hiv-pos"
                         id="crag-serico-pos_gravidas-hiv-pos"></td>
                 <td><input type="number" name="crag-serico-pos_total_lt-15" id="crag-serico-pos_total_lt-15" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_lt-15"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="crag-serico-pos_total_15-plus" id="crag-serico-pos_total_15-plus"
-                        value="0" tabindex="-1" readonly="readonly" data-eden-total="total_15-plus"></td>
+                        value="0" tabindex="-1" readonly="readonly" data-total="total_15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">15</th>
                 <th scope="row">Número de utentes com CrAg sérico positivo e com resultado de CrAg no LCR positivo
                     durante o mês</th>
                 <td><input type="number" min="0" name="crag-lcr_inicios-tarv_lt-15" id="crag-lcr_inicios-tarv_lt-15"
-                        data-eden-group="total_lt-15"></td>
+                        data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-lcr_inicios-tarv_15-plus" id="crag-lcr_inicios-tarv_15-plus"
-                        data-eden-group="total_15-plus"></td>
+                        data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-lcr_reinicios-tarv_lt-15" id="crag-lcr_reinicios-tarv_lt-15"
-                        data-eden-group="total_lt-15"></td>
+                        data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-lcr_reinicios-tarv_15-plus"
-                        id="crag-lcr_reinicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="crag-lcr_reinicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-lcr_activos-tarv_lt-15" id="crag-lcr_activos-tarv_lt-15"
-                        data-eden-group="total_lt-15"></td>
+                        data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="crag-lcr_activos-tarv_15-plus" id="crag-lcr_activos-tarv_15-plus"
-                        data-eden-group="total_15-plus"></td>
+                        data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="crag-lcr_gravidas-hiv-pos" id="crag-lcr_gravidas-hiv-pos"></td>
                 <td><input type="number" name="crag-lcr_total_lt-15" id="crag-lcr_total_lt-15" value="0" tabindex="-1"
-                        readonly="readonly" data-eden-total="total_lt-15"></td>
+                        readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="crag-lcr_total_15-plus" id="crag-lcr_total_15-plus" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_15-plus"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">16</th>
                 <th scope="row">Número de utentes com CrAg sérico positivo que iniciaram tratamento preventivo de MCC
                     durante o mês</th>
                 <td><input type="number" min="0" name="mcc-preventivo_inicios-tarv_lt-15"
-                        id="mcc-preventivo_inicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="mcc-preventivo_inicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="mcc-preventivo_inicios-tarv_15-plus"
-                        id="mcc-preventivo_inicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="mcc-preventivo_inicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="mcc-preventivo_reinicios-tarv_lt-15"
-                        id="mcc-preventivo_reinicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="mcc-preventivo_reinicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="mcc-preventivo_reinicios-tarv_15-plus"
-                        id="mcc-preventivo_reinicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="mcc-preventivo_reinicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="mcc-preventivo_activos-tarv_lt-15"
-                        id="mcc-preventivo_activos-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="mcc-preventivo_activos-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="mcc-preventivo_activos-tarv_15-plus"
-                        id="mcc-preventivo_activos-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="mcc-preventivo_activos-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="mmc-preventivo_gravidas-hiv-pos"
                         id="mmc-preventivo_gravidas-hiv-pos"></td>
                 <td><input type="number" name="mcc-preventivo_total_lt-15" id="mcc-preventivo_total_lt-15" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_lt-15"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="mcc-preventivo_total_15-plus" id="mcc-preventivo_total_15-plus" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_15-plus"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">17</th>
                 <th scope="row">Número de utentes com CrAg no LCR positivo que iniciaram tratamento de MCC durante o mês
                 </th>
                 <td><input type="number" min="0" name="mcc-tratamento_inicios-tarv_lt-15"
-                        id="mcc-tratamento_inicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="mcc-tratamento_inicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="mcc-tratamento_inicios-tarv_15-plus"
-                        id="mcc-tratamento_inicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="mcc-tratamento_inicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="mcc-tratamento_reinicios-tarv_lt-15"
-                        id="mcc-tratamento_reinicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="mcc-tratamento_reinicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="mcc-tratamento_reinicios-tarv_15-plus"
-                        id="mcc-tratamento_reinicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="mcc-tratamento_reinicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="mcc-tratamento_activos-tarv_lt-15"
-                        id="mcc-tratamento_activos-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="mcc-tratamento_activos-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="mcc-tratamento_activos-tarv_15-plus"
-                        id="mcc-tratamento_activos-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="mcc-tratamento_activos-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="mcc-tratamento_gravidas-hiv-pos"
                         id="mcc-tratamento_gravidas-hiv-pos"></td>
                 <td><input type="number" name="mcc-tratamento_total_lt-15" id="mcc-tratamento_total_lt-15" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_lt-15"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="mcc-tratamento_total_15-plus" id="mcc-tratamento_total_15-plus" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_15-plus"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">18</th>
                 <th scope="row">Número de utentes com sarcoma de kaposi e com indicação para quimioterapia durante o mês
                 </th>
                 <td><input type="number" min="0" name="sk-quimio-indicacao_inicios-tarv_lt-15"
-                        id="sk-quimio-indicacao_inicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="sk-quimio-indicacao_inicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="sk-quimio-indicacao_inicios-tarv_15-plus"
-                        id="sk-quimio-indicacao_inicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="sk-quimio-indicacao_inicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="sk-quimio-indicacao_reinicios-tarv_lt-15"
-                        id="sk-quimio-indicacao_reinicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="sk-quimio-indicacao_reinicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="sk-quimio-indicacao_reinicios-tarv_15-plus"
-                        id="sk-quimio-indicacao_reinicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="sk-quimio-indicacao_reinicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="sk-quimio-indicacao_activos-tarv_lt-15"
-                        id="sk-quimio-indicacao_activos-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="sk-quimio-indicacao_activos-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="sk-quimio-indicacao_activos-tarv_15-plus"
-                        id="sk-quimio-indicacao_activos-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="sk-quimio-indicacao_activos-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="sk-quimio-indicacao_gravidas-hiv-pos"
                         id="sk-quimio-indicacao_gravidas-hiv-pos"></td>
                 <td><input type="number" name="sk-quimio-indicacao_total_lt-15" id="sk-quimio-indicacao_total_lt-15"
-                        value="0" tabindex="-1" readonly="readonly" data-eden-total="total_lt-15"></td>
+                        value="0" tabindex="-1" readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="sk-quimio-indicacao_total_15-plus" id="sk-quimio-indicacao_total_15-plus"
-                        value="0" tabindex="-1" readonly="readonly" data-eden-total="total_15-plus"></td>
+                        value="0" tabindex="-1" readonly="readonly" data-total="total_15-plus"></td>
             </tr>
             <tr>
                 <th scope="row" class="tes-dah__row-number">19</th>
                 <th scope="row">Número de utentes com sarcoma de kaposi que estão em quimioterapia durante o mês</th>
                 <td><input type="number" min="0" name="kaposi-quimio_inicios-tarv_lt-15"
-                        id="kaposi-quimio_inicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="kaposi-quimio_inicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="kaposi-quimio_inicios-tarv_15-plus"
-                        id="kaposi-quimio_inicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="kaposi-quimio_inicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="kaposi-quimio_reinicios-tarv_lt-15"
-                        id="kaposi-quimio_reinicios-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="kaposi-quimio_reinicios-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="kaposi-quimio_reinicios-tarv_15-plus"
-                        id="kaposi-quimio_reinicios-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="kaposi-quimio_reinicios-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="kaposi-quimio_activos-tarv_lt-15"
-                        id="kaposi-quimio_activos-tarv_lt-15" data-eden-group="total_lt-15"></td>
+                        id="kaposi-quimio_activos-tarv_lt-15" data-group="total_lt-15"></td>
                 <td><input type="number" min="0" name="kaposi-quimio_activos-tarv_15-plus"
-                        id="kaposi-quimio_activos-tarv_15-plus" data-eden-group="total_15-plus"></td>
+                        id="kaposi-quimio_activos-tarv_15-plus" data-group="total_15-plus"></td>
                 <td><input type="number" min="0" name="kaposi-quimio_gravidas-hiv-pos"
                         id="kaposi-quimio_gravidas-hiv-pos"></td>
                 <td><input type="number" name="kaposi-quimio_total_lt-15" id="kaposi-quimio_total_lt-15" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_lt-15"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_lt-15"></td>
                 <td><input type="number" name="kaposi-quimio_total_15-plus" id="kaposi-quimio_total_15-plus" value="0"
-                        tabindex="-1" readonly="readonly" data-eden-total="total_15-plus"></td>
+                        tabindex="-1" readonly="readonly" data-total="total_15-plus"></td>
             </tr>
         </tbody>
     </table>
@@ -649,9 +649,9 @@
     </footer>
 
     <!-- Editor de Notas do Relatório -->
-    <div class="eden-c-notes-editor" data-eden-js="notes-editor">
+    <div class="eden-c-notes-editor" data-js="notes-editor">
         <p id="tes-notes" class="eden-c-notes-editor__content" contenteditable="true"
-            data-eden-placeholder="Adicionar uma nota..." data-eden-js="report-notes"></p>
+            data-placeholder="Adicionar uma nota..." data-js="report-notes"></p>
     </div>
 </div>
 <div class="eden-c-page-footer">

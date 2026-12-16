@@ -1,4 +1,4 @@
-<div class="eden-c-page eden-c-page--portrait tes-hiv" data-eden-js="tes-report">
+<div class="eden-c-page eden-c-page--portrait tes-hiv" data-js="tes-report">
     <header class="tes-hiv__header">
         <div class="tes-hiv__header-gov">
             <figure class="tes-c-gov tes-c-gov--text-uppercase tes-c-gov--horizontal">
@@ -44,7 +44,7 @@
             </div>
         </div>
     </header>
-    <table class="eden-c-table" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-row-label-col-index="1">
         <colgroup>
             <col style="width: 50px">
             <col style="width: 320px">
@@ -62,11 +62,11 @@
                         <input type="number" name="health-unit-code" id="health-unit-code">
                     </div>
                 </td>
-                <th scope="col" rowspan="2" data-eden-col-label="c1">0-4 <br> anos</th>
-                <th scope="col" rowspan="2" data-eden-col-label="c2">5-9 <br> anos</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c3 c4">10-14 anos</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c5 c6">15-19 anos</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c7 c8">20/ + anos</th>
+                <th scope="col" rowspan="2" data-col-label="c1">0-4 <br> anos</th>
+                <th scope="col" rowspan="2" data-col-label="c2">5-9 <br> anos</th>
+                <th scope="colgroup" colspan="2" data-col-label="c3 c4">10-14 anos</th>
+                <th scope="colgroup" colspan="2" data-col-label="c5 c6">15-19 anos</th>
+                <th scope="colgroup" colspan="2" data-col-label="c7 c8">20/ + anos</th>
                 <td rowspan="2" class="eden-u-cell-spacer"></td>
                 <th scope="col" rowspan="2">Total <br>0-14 <br>anos</th>
                 <th scope="col" rowspan="2">Total <br>15/ + <br>anos</th>
@@ -75,12 +75,12 @@
                 <th scope="col" rowspan="2">Adoles <br>centes <br>10-19 A.</th>
             </tr>
             <tr>
-                <th scope="col" data-eden-complementary-label="c3">F</th>
-                <th scope="col" data-eden-complementary-label="c4">M</th>
-                <th scope="col" data-eden-complementary-label="c5">F</th>
-                <th scope="col" data-eden-complementary-label="c6">M</th>
-                <th scope="col" data-eden-complementary-label="c7">F</th>
-                <th scope="col" data-eden-complementary-label="c8">M</th>
+                <th scope="col" data-complementary-label="c3">F</th>
+                <th scope="col" data-complementary-label="c4">M</th>
+                <th scope="col" data-complementary-label="c5">F</th>
+                <th scope="col" data-complementary-label="c6">M</th>
+                <th scope="col" data-complementary-label="c7">F</th>
+                <th scope="col" data-complementary-label="c8">M</th>
             </tr>
         </thead>
         <tbody>
@@ -93,7 +93,7 @@
                         type="number" 
                         name="a1_0-4"
                         id="a1_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec1_0-4 sec1_0-14 sec1_grand-total">
                 </td>
                 <td>
@@ -101,7 +101,7 @@
                         type="number" 
                         name="a1_5-9"
                         id="a1_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec1_5-9 sec1_0-14 sec1_grand-total">
                 </td>
                 <td>
@@ -109,7 +109,7 @@
                         type="number" 
                         name="a1_10-14_f"
                         id="a1_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec1_10-14_f sec1_0-14 sec1_grand-total sec1_10-19">
                 </td>
                 <td>
@@ -117,7 +117,7 @@
                         type="number" 
                         name="a1_10-14_m"
                         id="a1_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec1_10-14_m sec1_0-14 sec1_grand-total sec1_10-19">
                 </td>
                 <!-- 15 - >= 20 years -->
@@ -126,7 +126,7 @@
                         type="number" 
                         name="a1_15-19_f"
                         id="a1_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec1_15-19_f sec1_15-plus sec1_grand-total sec1_10-19">
                 </td>
                 <td>
@@ -134,7 +134,7 @@
                         type="number" 
                         name="a1_15-19_m"
                         id="a1_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec1_15-19_m sec1_15-plus sec1_grand-total sec1_10-19">
                 </td>
                 <td>
@@ -142,7 +142,7 @@
                         type="number" 
                         name="a1_20-plus_f"
                         id="a1_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec1_20-plus_f sec1_15-plus sec1_grand-total">
                 </td>
                 <td>
@@ -150,7 +150,7 @@
                         type="number" 
                         name="a1_20-plus_m"
                         id="a1_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec1_20-plus_m sec1_15-plus sec1_grand-total">
                 </td>
                 <td rowspan="3" class="eden-u-cell-spacer"></td>
@@ -163,7 +163,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -174,7 +174,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -185,7 +185,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <td rowspan="3" class="eden-u-cell-spacer"></td>
                 <!-- Total Adolescente -->
@@ -197,7 +197,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
             <tr>
@@ -209,7 +209,7 @@
                         type="number" 
                         name="a2_0-4"
                         id="a2_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec1_0-4 sec1_0-14 sec1_grand-total">
                 </td>
                 <td>
@@ -217,7 +217,7 @@
                         type="number" 
                         name="a2_5-9"
                         id="a2_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec1_5-9 sec1_0-14 sec1_grand-total">
                 </td>
                 <td>
@@ -225,7 +225,7 @@
                         type="number" 
                         name="a2_10-14_f"
                         id="a2_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec1_10-14_f sec1_0-14 sec1_grand-total sec1_10-19">
                 </td>
                 <td>
@@ -233,7 +233,7 @@
                         type="number" 
                         name="a2_10-14_m"
                         id="a2_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec1_10-14_m sec1_0-14 sec1_grand-total sec1_10-19">
                 </td>
                 <!-- 15 - >= 20 years -->
@@ -242,7 +242,7 @@
                         type="number" 
                         name="a2_15-19_f"
                         id="a2_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec1_15-19_f sec1_15-plus sec1_grand-total sec1_10-19">
                 </td>
                 <td>
@@ -250,7 +250,7 @@
                         type="number" 
                         name="a2_15-19_m"
                         id="a2_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec1_15-19_m sec1_15-plus sec1_grand-total sec1_10-19">
                 </td>
                 <td>
@@ -258,7 +258,7 @@
                         type="number" 
                         name="a2_20-plus_f"
                         id="a2_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec1_20-plus_f sec1_15-plus sec1_grand-total">
                 </td>
                 <td>
@@ -266,7 +266,7 @@
                         type="number" 
                         name="a2_20-plus_m"
                         id="a2_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec1_20-plus_m sec1_15-plus sec1_grand-total">
                 </td>
                 <!-- Subtotal 0 - 14 years -->
@@ -278,7 +278,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -289,7 +289,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -300,7 +300,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <!-- Total Adolescente -->
                 <td>
@@ -311,7 +311,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
             <tr>
@@ -325,7 +325,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_0-4">
+                        data-total="sec1_0-4">
                 </td>
                 <td>
                     <input 
@@ -335,7 +335,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_5-9">
+                        data-total="sec1_5-9">
                 </td>
                 <td>
                     <input 
@@ -345,7 +345,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_10-14_f">
+                        data-total="sec1_10-14_f">
                 </td>
                 <td>
                     <input 
@@ -355,7 +355,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_10-14_m">
+                        data-total="sec1_10-14_m">
                 </td>
                 <td>
                     <input 
@@ -365,7 +365,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_15-19_f">
+                        data-total="sec1_15-19_f">
                 </td>
                 <td>
                     <input 
@@ -375,7 +375,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_15-19_m">
+                        data-total="sec1_15-19_m">
                 </td>
                  <td>
                     <input 
@@ -385,7 +385,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_20-plus_f">
+                        data-total="sec1_20-plus_f">
                 </td>
                  <td>
                     <input 
@@ -395,7 +395,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_20-plus_m">
+                        data-total="sec1_20-plus_m">
                 </td>
                  <td>
                     <input 
@@ -405,7 +405,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_0-14">
+                        data-total="sec1_0-14">
                 </td>
                  <td>
                     <input 
@@ -415,7 +415,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_15-plus">
+                        data-total="sec1_15-plus">
                 </td>
                  <td>
                     <input 
@@ -425,7 +425,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_grand-total">
+                        data-total="sec1_grand-total">
                 </td>
                  <td>
                     <input 
@@ -435,12 +435,12 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec1_10-19">
+                        data-total="sec1_10-19">
                 </td>
             </tr>
         </tbody>
     </table>
-    <table class="eden-c-table" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-row-label-col-index="1">
         <colgroup>
             <col style="width: 20px">
             <col style="width: 50px">
@@ -454,11 +454,11 @@
         <thead>
             <tr>
                 <td colspan="3" rowspan="2" class="eden-u-border-none"></td>
-                <th scope="col" rowspan="2" data-eden-col-label="c1">0-4 <br> anos</th>
-                <th scope="col" rowspan="2" data-eden-col-label="c2">5-9 <br> anos</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c3 c4">10-14 anos</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c5 c6">15-19 anos</th>
-                <th scope="colgroup" colspan="2" data-eden-col-label="c7 c8">20/ + anos</th>
+                <th scope="col" rowspan="2" data-col-label="c1">0-4 <br> anos</th>
+                <th scope="col" rowspan="2" data-col-label="c2">5-9 <br> anos</th>
+                <th scope="colgroup" colspan="2" data-col-label="c3 c4">10-14 anos</th>
+                <th scope="colgroup" colspan="2" data-col-label="c5 c6">15-19 anos</th>
+                <th scope="colgroup" colspan="2" data-col-label="c7 c8">20/ + anos</th>
                 <td rowspan="2" class="eden-u-cell-spacer"></td>
                 <th scope="col" rowspan="2">Total <br>0-14 <br>anos</th>
                 <th scope="col" rowspan="2">Total <br>15/ + <br>anos</th>
@@ -467,17 +467,17 @@
                 <th scope="col" rowspan="2">Adoles <br>centes <br>10-19 A.</th>
             </tr>
             <tr>
-                <th scope="col" data-eden-complementary-label="c3">F</th>
-                <th scope="col" data-eden-complementary-label="c4">M</th>
-                <th scope="col" data-eden-complementary-label="c5">F</th>
-                <th scope="col" data-eden-complementary-label="c6">M</th>
-                <th scope="col" data-eden-complementary-label="c7">F</th>
-                <th scope="col" data-eden-complementary-label="c8">M</th>
+                <th scope="col" data-complementary-label="c3">F</th>
+                <th scope="col" data-complementary-label="c4">M</th>
+                <th scope="col" data-complementary-label="c5">F</th>
+                <th scope="col" data-complementary-label="c6">M</th>
+                <th scope="col" data-complementary-label="c7">F</th>
+                <th scope="col" data-complementary-label="c8">M</th>
             </tr>
         </thead>
         <tbody>
-            <tr data-eden-row-label-col-index="2" data-eden-row-category-id="entradas">
-                <th scope="rowgroup" rowspan="4" class="eden-u-padding-none"><span class="eden-u-text-vertical"  data-eden-row-category-label="entradas">Entradas</span></th>
+            <tr data-row-label-col-index="2" data-row-category-id="entradas">
+                <th scope="rowgroup" rowspan="4" class="eden-u-padding-none"><span class="eden-u-text-vertical"  data-row-category-label="entradas">Entradas</span></th>
                 <th scope="row" class="eden-u-text-center eden-u-print-font-serif">B.1)</th>
                 <th scope="row">Nº de pacientes que iniciou TARV nesta unidade <br> sanitária <span class="eden-u-text-underline">durante o mês</span></th>
                 <!-- 0 - 14 years -->
@@ -486,7 +486,7 @@
                         type="number" 
                         name="b1_0-4"
                         id="b1_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec2_0-4 sec2_0-14 sec2_grand-total  
                                         sec4_0-4 sec4_0-14 sec4_grand-total  
                                         sec5_0-4 sec5_0-14 sec5_grand-total">
@@ -496,7 +496,7 @@
                         type="number" 
                         name="b1_5-9"
                         id="b1_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec2_5-9 sec2_0-14 sec2_grand-total  
                                         sec4_5-9 sec4_0-14 sec4_grand-total  
                                         sec5_5-9 sec5_0-14 sec5_grand-total">
@@ -506,7 +506,7 @@
                         type="number" 
                         name="b1_10-14_f"
                         id="b1_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec2_10-14_f sec2_0-14 sec2_grand-total  sec2_10-19 
                                         sec4_10-14_f sec4_0-14 sec4_grand-total sec4_10-19 
                                         sec5_10-14_f sec5_0-14 sec5_grand-total sec5_10-19">
@@ -516,7 +516,7 @@
                         type="number" 
                         name="b1_10-14_m"
                         id="b1_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec2_10-14_m sec2_0-14 sec2_grand-total  sec2_10-19 
                                         sec4_10-14_m sec4_0-14 sec4_grand-total sec4_10-19 
                                         sec5_10-14_m sec5_0-14 sec5_grand-total sec5_10-19">
@@ -527,7 +527,7 @@
                         type="number" 
                         name="b1_15-19_f"
                         id="b1_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec2_15-19_f sec2_15-plus sec2_grand-total  sec2_10-19 
                                         sec4_15-19_f sec4_15-plus sec4_grand-total sec4_10-19 
                                         sec5_15-19_f sec5_15-plus sec5_grand-total sec5_10-19">
@@ -537,7 +537,7 @@
                         type="number" 
                         name="b1_15-19_m"
                         id="b1_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec2_15-19_m sec2_15-plus sec2_grand-total  sec2_10-19 
                                         sec4_15-19_m sec4_15-plus sec4_grand-total sec4_10-19 
                                         sec5_15-19_m sec5_15-plus sec5_grand-total sec5_10-19">
@@ -547,7 +547,7 @@
                         type="number" 
                         name="b1_20-plus_f"
                         id="b1_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec2_20-plus_f sec2_15-plus sec2_grand-total  
                                         sec4_20-plus_f sec4_15-plus sec4_grand-total  
                                         sec5_20-plus_f sec5_15-plus sec5_grand-total">
@@ -557,7 +557,7 @@
                         type="number" 
                         name="b1_20-plus_m"
                         id="b1_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec2_20-plus_m sec2_15-plus sec2_grand-total  
                                         sec4_20-plus_m sec4_15-plus sec4_grand-total  
                                         sec5_20-plus_m sec5_15-plus sec5_grand-total">
@@ -572,7 +572,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -583,7 +583,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -594,7 +594,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <td rowspan="4"  class="eden-u-cell-spacer"></td>
                 <!-- Total Adolescente -->
@@ -606,10 +606,10 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
-            <tr data-eden-row-category-id="entradas">
+            <tr data-row-category-id="entradas">
                 <th scope="row" class="eden-u-print-font-serif">B.2)</th>
                 <th scope="row">Nº de transferidos de outras US em TARV <br> <span class="eden-u-text-underline">durante o mês</span></th>
                 <!-- 0 - 14 years -->
@@ -618,7 +618,7 @@
                         type="number" 
                         name="b2_0-4"
                         id="b2_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec2_0-4 sec2_0-14 sec2_grand-total  
                                         sec5_0-4 sec5_0-14 sec5_grand-total">
                 </td>
@@ -627,7 +627,7 @@
                         type="number" 
                         name="b2_5-9"
                         id="b2_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec2_5-9 sec2_0-14 sec2_grand-total  
                                         sec5_5-9 sec5_0-14 sec5_grand-total">
                 </td>
@@ -636,7 +636,7 @@
                         type="number" 
                         name="b2_10-14_f"
                         id="b2_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec2_10-14_f sec2_0-14 sec2_grand-total  sec2_10-19  
                                         sec5_10-14_f sec5_0-14 sec5_grand-total  sec2_10-19">
                 </td>
@@ -645,7 +645,7 @@
                         type="number" 
                         name="b2_10-14_m"
                         id="b2_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec2_10-14_m sec2_0-14 sec2_grand-total  sec2_10-19 
                                         sec5_10-14_m sec5_0-14 sec5_grand-total  sec2_10-19">
                 </td>
@@ -655,7 +655,7 @@
                         type="number" 
                         name="b2_15-19_f"
                         id="b2_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec2_15-19_f sec2_15-plus sec2_grand-total  sec2_10-19 
                                         sec5_15-19_f sec5_15-plus sec5_grand-total  sec2_10-19">
                 </td>
@@ -664,7 +664,7 @@
                         type="number" 
                         name="b2_15-19_m"
                         id="b2_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec2_15-19_m sec2_15-plus sec2_grand-total  sec2_10-19 
                                         sec5_15-19_m sec5_15-plus sec5_grand-total  sec2_10-19">
                 </td>
@@ -673,7 +673,7 @@
                         type="number" 
                         name="b2_20-plus_f"
                         id="b2_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec2_20-plus_f sec2_15-plus sec2_grand-total  
                                         sec5_20-plus_f sec5_15-plus sec5_grand-total">
                 </td>
@@ -682,7 +682,7 @@
                         type="number" 
                         name="b2_20-plus_m"
                         id="b2_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec2_20-plus_m sec2_15-plus sec2_grand-total  
                                         sec5_20-plus_m sec5_15-plus sec5_grand-total">
                 </td>
@@ -695,7 +695,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -706,7 +706,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -717,7 +717,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <!-- Total Adolescente -->
                 <td>
@@ -728,10 +728,10 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
-            <tr data-eden-row-category-id="entradas">
+            <tr data-row-category-id="entradas">
                 <th scope="row" class="eden-u-print-font-serif">B.3)</th>
                 <th scope="row">Nº de reinícios TARV <span class="eden-u-text-underline">durante o mês</span></th>
                 <!-- 0 - 14 years -->
@@ -740,7 +740,7 @@
                         type="number" 
                         name="b3_0-4"
                         id="b3_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec2_0-4 sec2_0-14 sec2_grand-total  
                                         sec5_0-4 sec5_0-14 sec5_grand-total">
                 </td>
@@ -749,7 +749,7 @@
                         type="number" 
                         name="b3_5-9"
                         id="b3_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec2_5-9 sec2_0-14 sec2_grand-total  
                                         sec5_5-9 sec5_0-14 sec5_grand-total">
                 </td>
@@ -758,7 +758,7 @@
                         type="number" 
                         name="b3_10-14_f"
                         id="b3_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec2_10-14_f sec2_0-14 sec2_grand-total  sec2_10-19 
                                         sec5_10-14_f sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
@@ -767,7 +767,7 @@
                         type="number" 
                         name="b3_10-14_m"
                         id="b3_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec2_10-14_m sec2_0-14 sec2_grand-total  sec2_10-19 
                                         sec5_10-14_m sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
@@ -777,7 +777,7 @@
                         type="number" 
                         name="b3_15-19_f"
                         id="b3_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec2_15-19_f sec2_15-plus sec2_grand-total  sec2_10-19 
                                         sec5_15-19_f sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
@@ -786,7 +786,7 @@
                         type="number" 
                         name="b3_15-19_m"
                         id="b3_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec2_15-19_m sec2_15-plus sec2_grand-total  sec2_10-19 
                                         sec5_15-19_m sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
@@ -795,7 +795,7 @@
                         type="number" 
                         name="b3_20-plus_f"
                         id="b3_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec2_20-plus_f sec2_15-plus sec2_grand-total  
                                         sec5_20-plus_f sec5_15-plus sec5_grand-total">
                 </td>
@@ -804,7 +804,7 @@
                         type="number" 
                         name="b3_20-plus_m"
                         id="b3_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec2_20-plus_m sec2_15-plus sec2_grand-total  
                                         sec5_20-plus_m sec5_15-plus sec5_grand-total">
                 </td>
@@ -817,7 +817,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -828,7 +828,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -839,7 +839,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <!-- Total Adolescente -->
                 <td>
@@ -850,7 +850,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
             <tr class="eden-c-table__row--toned">
@@ -864,7 +864,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_0-4">
+                        data-total="sec2_0-4">
                 </td>
                 <td>
                     <input 
@@ -874,7 +874,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_5-9">
+                        data-total="sec2_5-9">
                 </td>
                 <td>
                     <input 
@@ -884,7 +884,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_10-14_f">
+                        data-total="sec2_10-14_f">
                 </td>
                 <td>
                     <input 
@@ -894,7 +894,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_10-14_m">
+                        data-total="sec2_10-14_m">
                 </td>
                 <td>
                     <input 
@@ -904,7 +904,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_15-19_f">
+                        data-total="sec2_15-19_f">
                 </td>
                 <td>
                     <input 
@@ -914,7 +914,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_15-19_m">
+                        data-total="sec2_15-19_m">
                 </td>
                  <td>
                     <input 
@@ -924,7 +924,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_20-plus_f">
+                        data-total="sec2_20-plus_f">
                 </td>
                  <td>
                     <input 
@@ -934,7 +934,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_20-plus_m">
+                        data-total="sec2_20-plus_m">
                 </td>
                  <td>
                     <input 
@@ -944,7 +944,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_0-14">
+                        data-total="sec2_0-14">
                 </td>
                  <td>
                     <input 
@@ -954,7 +954,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_15-plus">
+                        data-total="sec2_15-plus">
                 </td>
                  <td>
                     <input 
@@ -964,7 +964,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_grand-total">
+                        data-total="sec2_grand-total">
                 </td>
                  <td>
                     <input 
@@ -974,13 +974,13 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec2_10-19">
+                        data-total="sec2_10-19">
                 </td>
             </tr>
         </tbody>
         <tbody>
-            <tr data-eden-row-label-col-index="2" data-eden-row-category-id="saidas">
-                <th scope="rowgroup" rowspan="5" class="eden-u-padding-none"><span class="eden-u-text-vertical"  data-eden-row-category-label="saidas">Saidas</span></th>
+            <tr data-row-label-col-index="2" data-row-category-id="saidas">
+                <th scope="rowgroup" rowspan="5" class="eden-u-padding-none"><span class="eden-u-text-vertical"  data-row-category-label="saidas">Saidas</span></th>
                 <th scope="row" class="eden-u-text-center eden-u-print-font-serif">B.5)</th>
                 <th scope="row">Nº de transferidos para outras US em TARV <br> <span class="eden-u-text-underline">durante o mês</span></th>
                 <!-- 0 - 14 years -->
@@ -989,7 +989,7 @@
                         type="number" 
                         name="b5_0-4"
                         id="b5_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec3_0-4 sec3_0-14 sec3_grand-total  
                                         sec5_0-4 sec5_0-14 sec5_grand-total">
                 </td>
@@ -998,7 +998,7 @@
                         type="number" 
                         name="b5_5-9"
                         id="b5_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec3_5-9 sec3_0-14 sec3_grand-total  
                                         sec5_5-9 sec5_0-14 sec5_grand-total">
                 </td>
@@ -1007,7 +1007,7 @@
                         type="number" 
                         name="b5_10-14_f"
                         id="b5_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec3_10-14_f sec3_0-14 sec3_grand-total sec3_10-19 
                                         sec5_10-14_f sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
@@ -1016,7 +1016,7 @@
                         type="number" 
                         name="b5_10-14_m"
                         id="b5_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec3_10-14_m sec3_0-14 sec3_grand-total sec3_10-19 
                                         sec5_10-14_m sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
@@ -1026,7 +1026,7 @@
                         type="number" 
                         name="b5_15-19_f"
                         id="b5_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec3_15-19_f sec3_15-plus sec3_grand-total sec3_10-19 
                                         sec5_15-19_f sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
@@ -1035,7 +1035,7 @@
                         type="number" 
                         name="b5_15-19_m"
                         id="b5_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec3_15-19_m sec3_15-plus sec3_grand-total sec3_10-19 
                                         sec5_15-19_m sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
@@ -1044,7 +1044,7 @@
                         type="number" 
                         name="b5_20-plus_f"
                         id="b5_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec3_20-plus_f sec3_15-plus sec3_grand-total  
                                         sec5_20-plus_f sec5_15-plus sec5_grand-total">
                 </td>
@@ -1053,7 +1053,7 @@
                         type="number" 
                         name="b5_20-plus_m"
                         id="b5_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec3_20-plus_m sec3_15-plus sec3_grand-total  
                                         sec5_20-plus_m sec5_15-plus sec5_grand-total">
                 </td>
@@ -1067,7 +1067,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -1078,7 +1078,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -1089,7 +1089,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <td rowspan="5" class="eden-u-cell-spacer"></td>
                 <!-- Total Adolescente -->
@@ -1101,10 +1101,10 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
-            <tr data-eden-row-category-id="saidas">
+            <tr data-row-category-id="saidas">
                 <th scope="row" class="eden-u-print-font-serif">B.6)</th>
                 <th scope="row">Nº de suspensos TARV <span class="eden-u-text-underline">durante o mês</span></th>
                 <!-- 0 - 14 years -->
@@ -1113,7 +1113,7 @@
                         type="number" 
                         name="b6_0-4"
                         id="b6_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec3_0-4 sec3_0-14 sec3_grand-total">
                 </td>
                 <td>
@@ -1121,7 +1121,7 @@
                         type="number" 
                         name="b6_5-9"
                         id="b6_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec3_5-9 sec3_0-14 sec3_grand-total">
                 </td>
                 <td>
@@ -1129,7 +1129,7 @@
                         type="number" 
                         name="b6_10-14_f"
                         id="b6_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec3_10-14_f sec3_0-14 sec3_grand-total sec3_10-19">
                 </td>
                 <td>
@@ -1137,7 +1137,7 @@
                         type="number" 
                         name="b6_10-14_m"
                         id="b6_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec3_10-14_m sec3_0-14 sec3_grand-total sec3_10-19">
                 </td>
                 <!-- 15 - >= 20 years -->
@@ -1146,7 +1146,7 @@
                         type="number" 
                         name="b6_15-19_f"
                         id="b6_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec3_15-19_f sec3_15-plus sec3_grand-total sec3_10-19">
                 </td>
                 <td>
@@ -1154,7 +1154,7 @@
                         type="number" 
                         name="b6_15-19_m"
                         id="b6_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec3_15-19_m sec3_15-plus sec3_grand-total sec3_10-19">
                 </td>
                 <td>
@@ -1162,7 +1162,7 @@
                         type="number" 
                         name="b6_20-plus_f"
                         id="b6_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec3_20-plus_f sec3_15-plus sec3_grand-total">
                 </td>
                 <td>
@@ -1170,7 +1170,7 @@
                         type="number" 
                         name="b6_20-plus_m"
                         id="b6_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec3_20-plus_m sec3_15-plus sec3_grand-total">
                 </td>
                 <!-- Subtotal 0 - 14 years -->
@@ -1182,7 +1182,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -1193,7 +1193,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -1204,7 +1204,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <!-- Total Adolescente -->
                 <td>
@@ -1215,10 +1215,10 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
-            <tr data-eden-row-category-id="saidas">
+            <tr data-row-category-id="saidas">
                 <th scope="row" class="eden-u-print-font-serif">B.7)</th>
                 <th scope="row">Nº de abandonos TARV <span class="eden-u-text-underline">durante o mês</span></th>
                 <!-- 0 - 14 years -->
@@ -1227,7 +1227,7 @@
                         type="number" 
                         name="b7_0-4"
                         id="b7_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec3_0-4 sec3_0-14 sec3_grand-total  
                                         sec5_0-4 sec5_0-14 sec5_grand-total">
                 </td>
@@ -1236,7 +1236,7 @@
                         type="number" 
                         name="b7_5-9"
                         id="b7_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec3_5-9 sec3_0-14 sec3_grand-total  
                                         sec5_5-9 sec5_0-14 sec5_grand-total">
                 </td>
@@ -1245,7 +1245,7 @@
                         type="number" 
                         name="b7_10-14_f"
                         id="b7_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec3_10-14_f sec3_0-14 sec3_grand-total sec3_10-19 
                                         sec5_10-14_f sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
@@ -1254,7 +1254,7 @@
                         type="number" 
                         name="b7_10-14_m"
                         id="b7_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec3_10-14_m sec3_0-14 sec3_grand-total sec3_10-19 
                                         sec5_10-14_m sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
@@ -1264,7 +1264,7 @@
                         type="number" 
                         name="b7_15-19_f"
                         id="b7_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec3_15-19_f sec3_15-plus sec3_grand-total sec3_10-19 
                                         sec5_15-19_f sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
@@ -1273,7 +1273,7 @@
                         type="number" 
                         name="b7_15-19_m"
                         id="b7_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec3_15-19_m sec3_15-plus sec3_grand-total sec3_10-19 
                                         sec5_15-19_m sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
@@ -1282,7 +1282,7 @@
                         type="number" 
                         name="b7_20-plus_f"
                         id="b7_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec3_20-plus_f sec3_15-plus sec3_grand-total  
                                         sec5_20-plus_f sec5_15-plus sec5_grand-total">
                 </td>
@@ -1291,7 +1291,7 @@
                         type="number" 
                         name="b7_20-plus_m"
                         id="b7_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec3_20-plus_m sec3_15-plus sec3_grand-total  
                                         sec5_20-plus_m sec5_15-plus sec5_grand-total">
                 </td>
@@ -1304,7 +1304,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -1315,7 +1315,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -1326,7 +1326,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <!-- Total Adolescente -->
                 <td>
@@ -1337,10 +1337,10 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
-            <tr data-eden-row-category-id="saidas">
+            <tr data-row-category-id="saidas">
                 <th scope="row" class="eden-u-print-font-serif">B.8)</th>
                 <th scope="row">Nº de óbitos TARV <span class="eden-u-text-underline">durante o mês</span></th>
                 <!-- 0 - 14 years -->
@@ -1349,7 +1349,7 @@
                         type="number" 
                         name="b8_0-4"
                         id="b8_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec3_0-4 sec3_0-14 sec3_grand-total  
                                         sec5_0-4 sec5_0-14 sec5_grand-total">
                 </td>
@@ -1358,7 +1358,7 @@
                         type="number" 
                         name="b8_5-9"
                         id="b8_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec3_5-9 sec3_0-14 sec3_grand-total  
                                         sec5_5-9 sec5_0-14 sec5_grand-total">
                 </td>
@@ -1367,7 +1367,7 @@
                         type="number" 
                         name="b8_10-14_f"
                         id="b8_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec3_10-14_f sec3_0-14 sec3_grand-total sec3_10-19 
                                         sec5_10-14_f sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
@@ -1376,7 +1376,7 @@
                         type="number" 
                         name="b8_10-14_m"
                         id="b8_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec3_10-14_m sec3_0-14 sec3_grand-total sec3_10-19 
                                         sec5_10-14_m sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
@@ -1386,7 +1386,7 @@
                         type="number" 
                         name="b8_15-19_f"
                         id="b8_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec3_15-19_f sec3_15-plus sec3_grand-total sec3_10-19 
                                         sec5_15-19_f sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
@@ -1395,7 +1395,7 @@
                         type="number" 
                         name="b8_15-19_m"
                         id="b8_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec3_15-19_m sec3_15-plus sec3_grand-total sec3_10-19 
                                         sec5_15-19_m sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
@@ -1404,7 +1404,7 @@
                         type="number" 
                         name="b8_20-plus_f"
                         id="b8_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec3_20-plus_f sec3_15-plus sec3_grand-total  
                                         sec5_20-plus_f sec5_15-plus sec5_grand-total">
                 </td>
@@ -1413,7 +1413,7 @@
                         type="number" 
                         name="b8_20-plus_m"
                         id="b8_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec3_20-plus_m sec3_15-plus sec3_grand-total  
                                         sec5_20-plus_m sec5_15-plus sec5_grand-total">
                 </td>
@@ -1426,7 +1426,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -1437,7 +1437,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -1448,7 +1448,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <!-- Total Adolescente -->
                 <td>
@@ -1459,7 +1459,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
             <tr class="eden-c-table__row--toned">
@@ -1473,7 +1473,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_0-4">
+                        data-total="sec3_0-4">
                 </td>
                 <td>
                     <input 
@@ -1483,7 +1483,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_5-9">
+                        data-total="sec3_5-9">
                 </td>
                 <td>
                     <input 
@@ -1493,7 +1493,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_10-14_f">
+                        data-total="sec3_10-14_f">
                 </td>
                 <td>
                     <input 
@@ -1503,7 +1503,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_10-14_m">
+                        data-total="sec3_10-14_m">
                 </td>
                 <td>
                     <input 
@@ -1513,7 +1513,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_15-19_f">
+                        data-total="sec3_15-19_f">
                 </td>
                 <td>
                     <input 
@@ -1523,7 +1523,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_15-19_m">
+                        data-total="sec3_15-19_m">
                 </td>
                  <td>
                     <input 
@@ -1533,7 +1533,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_20-plus_f">
+                        data-total="sec3_20-plus_f">
                 </td>
                  <td>
                     <input 
@@ -1543,7 +1543,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_20-plus_m">
+                        data-total="sec3_20-plus_m">
                 </td>
                  <td>
                     <input 
@@ -1553,7 +1553,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_0-14">
+                        data-total="sec3_0-14">
                 </td>
                  <td>
                     <input 
@@ -1563,7 +1563,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_15-plus">
+                        data-total="sec3_15-plus">
                 </td>
                  <td>
                     <input 
@@ -1573,7 +1573,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_grand-total">
+                        data-total="sec3_grand-total">
                 </td>
                  <td>
                     <input 
@@ -1583,7 +1583,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec3_10-19">
+                        data-total="sec3_10-19">
                 </td>
             </tr>
         </tbody>
@@ -1591,7 +1591,7 @@
             <tr class="eden-u-row-spacer-sm">
                 <td colspan="100%" class="eden-u-cell-spacer"></td>
             </tr>
-            <tr data-eden-row-label-col-index="2">
+            <tr data-row-label-col-index="2">
                 <th scope="rowgroup" rowspan="4" class="eden-u-border-none"></th>
                 <th scope="row" class="eden-u-text-center eden-u-print-font-serif">B.10)</th>
                 <th scope="row">Nº cumulativo de pacientes que iniciou TARV<br> nesta unidade sanitária <span class="eden-u-text-underline">até ao fim do mês <br> anterior</span> (copiar B.11 do mês anterior)</th>
@@ -1601,7 +1601,7 @@
                         type="number" 
                         name="b10_0-4"
                         id="b10_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                     sec4_0-4 sec4_0-14 sec4_grand-total">
                 </td>
                 <td>
@@ -1609,7 +1609,7 @@
                         type="number" 
                         name="b10_5-9"
                         id="b10_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec4_5-9 sec4_0-14 sec4_grand-total">
                 </td>
                 <td>
@@ -1617,7 +1617,7 @@
                         type="number" 
                         name="b10_10-14_f"
                         id="b10_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec4_10-14_f sec4_0-14 sec4_grand-total sec4_10-19">
                 </td>
                 <td>
@@ -1625,7 +1625,7 @@
                         type="number" 
                         name="b10_10-14_m"
                         id="b10_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19  
+                        data-group="0-14 grand-total 10-19  
                                         sec4_10-14_m sec4_0-14 sec4_grand-total sec4_10-19">
                 </td>
                 <!-- 15 - >= 20 years -->
@@ -1634,7 +1634,7 @@
                         type="number" 
                         name="b10_15-19_f"
                         id="b10_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19  
+                        data-group="15-plus grand-total 10-19  
                                         sec4_15-19_f sec4_15-plus sec4_grand-total sec4_10-19">
                 </td>
                 <td>
@@ -1642,7 +1642,7 @@
                         type="number" 
                         name="b10_15-19_m"
                         id="b10_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19  
+                        data-group="15-plus grand-total 10-19  
                                         sec4_15-19_m sec4_15-plus sec4_grand-total sec4_10-19">
                 </td>
                 <td>
@@ -1650,7 +1650,7 @@
                         type="number" 
                         name="b10_20-plus_f"
                         id="b10_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec4_20-plus_f sec4_15-plus sec4_grand-total">
                 </td>
                 <td>
@@ -1658,7 +1658,7 @@
                         type="number" 
                         name="b10_20-plus_m"
                         id="b10_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec4_20-plus_m sec4_15-plus sec4_grand-total">
                 </td>
                 <td rowspan="4" class="eden-u-cell-spacer"></td>
@@ -1671,7 +1671,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -1682,7 +1682,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -1693,7 +1693,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <td rowspan="4" class="eden-u-cell-spacer"></td>
                 <!-- Total Adolescente -->
@@ -1705,7 +1705,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
             <tr>
@@ -1720,7 +1720,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_0-4">
+                        data-total="sec4_0-4">
                 </td>
                 <td>
                     <input 
@@ -1730,7 +1730,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_5-9">
+                        data-total="sec4_5-9">
                 </td>
                 <td>
                     <input 
@@ -1740,7 +1740,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_10-14_f">
+                        data-total="sec4_10-14_f">
                 </td>
                 <td>
                     <input 
@@ -1750,7 +1750,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_10-14_m">
+                        data-total="sec4_10-14_m">
                 </td>
                 <td>
                     <input 
@@ -1760,7 +1760,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_15-19_f">
+                        data-total="sec4_15-19_f">
                 </td>
                 <td>
                     <input 
@@ -1770,7 +1770,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_15-19_m">
+                        data-total="sec4_15-19_m">
                 </td>
                  <td>
                     <input 
@@ -1780,7 +1780,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_20-plus_f">
+                        data-total="sec4_20-plus_f">
                 </td>
                  <td>
                     <input 
@@ -1790,7 +1790,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_20-plus_m">
+                        data-total="sec4_20-plus_m">
                 </td>
                  <td>
                     <input 
@@ -1800,7 +1800,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_0-14">
+                        data-total="sec4_0-14">
                 </td>
                  <td>
                     <input 
@@ -1810,7 +1810,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_15-plus">
+                        data-total="sec4_15-plus">
                 </td>
                  <td>
                     <input 
@@ -1820,7 +1820,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_grand-total">
+                        data-total="sec4_grand-total">
                 </td>
                  <td>
                     <input 
@@ -1830,7 +1830,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec4_10-19">
+                        data-total="sec4_10-19">
                 </td>
             </tr>
             <tr>
@@ -1842,7 +1842,7 @@
                         type="number" 
                         name="b12_0-4"
                         id="b12_0-4" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec5_0-4 sec5_0-14 sec5_grand-total">
                 </td>
                 <td>
@@ -1850,7 +1850,7 @@
                         type="number" 
                         name="b12_5-9"
                         id="b12_5-9" 
-                        data-eden-group="0-14 grand-total 
+                        data-group="0-14 grand-total 
                                         sec5_5-9 sec5_0-14 sec5_grand-total">
                 </td>
                 <td>
@@ -1858,7 +1858,7 @@
                         type="number" 
                         name="b12_10-14_f"
                         id="b12_10-14_f" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec5_10-14_f sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
                 <td>
@@ -1866,7 +1866,7 @@
                         type="number" 
                         name="b12_10-14_m"
                         id="b12_10-14_m" 
-                        data-eden-group="0-14 grand-total 10-19 
+                        data-group="0-14 grand-total 10-19 
                                         sec5_10-14_m sec5_0-14 sec5_grand-total sec5_10-19">
                 </td>
                 <!-- 15 - >= 20 years -->
@@ -1875,7 +1875,7 @@
                         type="number" 
                         name="b12_15-19_f"
                         id="b12_15-19_f" 
-                        data-eden-group="15-plus grand-total 10-19 
+                        data-group="15-plus grand-total 10-19 
                                         sec5_15-19_f sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
                 <td>
@@ -1883,7 +1883,7 @@
                         type="number" 
                         name="b12_15-19_m"
                         id="b12_15-19_m" 
-                        data-eden-group="15-plus grand-total 10-19  
+                        data-group="15-plus grand-total 10-19  
                                         sec5_15-19_m sec5_15-plus sec5_grand-total sec5_10-19">
                 </td>
                 <td>
@@ -1891,7 +1891,7 @@
                         type="number" 
                         name="b12_20-plus_f"
                         id="b12_20-plus_f" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec5_20-plus_f sec5_15-plus sec5_grand-total">
                 </td>
                 <td>
@@ -1899,7 +1899,7 @@
                         type="number" 
                         name="b12_20-plus_m"
                         id="b12_20-plus_m" 
-                        data-eden-group="15-plus grand-total 
+                        data-group="15-plus grand-total 
                                         sec5_20-plus_m sec5_15-plus sec5_grand-total">
                 </td>
                 <!-- Subtotal 0 - 14 years -->
@@ -1911,7 +1911,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="0-14">
+                        data-total="0-14">
                 </td>
                 <!-- Subtotal 15 - >= 20 years -->
                 <td>
@@ -1922,7 +1922,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="15-plus">
+                        data-total="15-plus">
                 </td>
                 <!-- Total Geral -->
                 <td>
@@ -1933,7 +1933,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="grand-total">
+                        data-total="grand-total">
                 </td>
                 <!-- Total Adolescente -->
                 <td>
@@ -1944,7 +1944,7 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="10-19">
+                        data-total="10-19">
                 </td>
             </tr>
             <tr>
@@ -1958,8 +1958,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_0-4" 
-                        data-eden-ending-balance="b12_0-4 b4_0-4 b9_0-4">
+                        data-total="sec5_0-4" 
+                        data-ending-balance="b12_0-4 b4_0-4 b9_0-4">
                 </td>
                 <td>
                     <input 
@@ -1969,8 +1969,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_5-9" 
-                        data-eden-ending-balance="b12_5-9 b4_5-9 b9_5-9">
+                        data-total="sec5_5-9" 
+                        data-ending-balance="b12_5-9 b4_5-9 b9_5-9">
                 </td>
                 <td>
                     <input 
@@ -1980,8 +1980,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_10-14_f" 
-                        data-eden-ending-balance="b12_10-14_f b4_10-14_f b9_10-14_f">
+                        data-total="sec5_10-14_f" 
+                        data-ending-balance="b12_10-14_f b4_10-14_f b9_10-14_f">
                 </td>
                 <td>
                     <input 
@@ -1991,8 +1991,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_10-14_m" 
-                        data-eden-ending-balance="b12_10-14_m b4_10-14_m b9_10-14_m">
+                        data-total="sec5_10-14_m" 
+                        data-ending-balance="b12_10-14_m b4_10-14_m b9_10-14_m">
                 </td>
                 <td>
                     <input 
@@ -2002,8 +2002,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_15-19_f" 
-                        data-eden-ending-balance="b12_15-19_f b4_15-19_f b9_15-19_f">
+                        data-total="sec5_15-19_f" 
+                        data-ending-balance="b12_15-19_f b4_15-19_f b9_15-19_f">
                 </td>
                 <td>
                     <input 
@@ -2013,8 +2013,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_15-19_m" 
-                        data-eden-ending-balance="b12_15-19_m b4_15-19_m b9_15-19_m">
+                        data-total="sec5_15-19_m" 
+                        data-ending-balance="b12_15-19_m b4_15-19_m b9_15-19_m">
                 </td>
                  <td>
                     <input 
@@ -2024,8 +2024,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_20-plus_f" 
-                        data-eden-ending-balance="b12_20-plus_f b4_20-plus_f b9_20-plus_f">
+                        data-total="sec5_20-plus_f" 
+                        data-ending-balance="b12_20-plus_f b4_20-plus_f b9_20-plus_f">
                 </td>
                  <td>
                     <input 
@@ -2035,8 +2035,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_20-plus_m" 
-                        data-eden-ending-balance="b12_20-plus_m b4_20-plus_m b9_20-plus_m">
+                        data-total="sec5_20-plus_m" 
+                        data-ending-balance="b12_20-plus_m b4_20-plus_m b9_20-plus_m">
                 </td>
                  <td>
                     <input 
@@ -2046,8 +2046,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_0-14" 
-                        data-eden-ending-balance="b12_0-14 b4_0-14 b9_0-14">
+                        data-total="sec5_0-14" 
+                        data-ending-balance="b12_0-14 b4_0-14 b9_0-14">
                 </td>
                  <td>
                     <input 
@@ -2057,8 +2057,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_15-plus" 
-                        data-eden-ending-balance="b12_15-plus b4_15-plus b9_15-plus">
+                        data-total="sec5_15-plus" 
+                        data-ending-balance="b12_15-plus b4_15-plus b9_15-plus">
                 </td>
                  <td>
                     <input 
@@ -2068,8 +2068,8 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_grand-total" 
-                        data-eden-ending-balance="b12_grand-total b4_grand-total b9_grand-total">
+                        data-total="sec5_grand-total" 
+                        data-ending-balance="b12_grand-total b4_grand-total b9_grand-total">
                 </td>
                  <td>
                     <input 
@@ -2079,13 +2079,13 @@
                         value="0" 
                         tabindex="-1" 
                         readonly 
-                        data-eden-total="sec5_10-19" 
-                        data-eden-ending-balance="b12_10-19 b4_10-19 b9_10-19">
+                        data-total="sec5_10-19" 
+                        data-ending-balance="b12_10-19 b4_10-19 b9_10-19">
                 </td>
             </tr>
         </tbody>
     </table>
-    <table class="eden-c-table" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-row-label-col-index="1">
         <colgroup>
             <col style="width: 50px">
             <col style="width: calc(320px + 50px * 8 + var(--eden-sys-space-100))">
@@ -2094,7 +2094,7 @@
         <thead>
             <th class="eden-u-border-none"></th>
             <th class="eden-u-border-none"></th>
-            <th class="eden-u-text-upper" scope="col" data-eden-col-label="c1">Total</th>
+            <th class="eden-u-text-upper" scope="col" data-col-label="c1">Total</th>
         </thead>
         <tbody>
             <tr>
@@ -2129,7 +2129,7 @@
             </tr>
         </tbody>
     </table>
-    <table class="eden-c-table" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-row-label-col-index="1">
         <colgroup>
             <col style="width: 50px">
             <col style="width: calc(320px + 50px * 8 + var(--eden-sys-space-100))">
@@ -2139,8 +2139,8 @@
         <thead>
             <th class="eden-u-border-none"></th>
             <th class="eden-u-border-none"></th>
-            <th scope="col" data-eden-col-label="c1">0-14 anos</th>
-            <th scope="col" data-eden-col-label="c2">15/ + anos</th>
+            <th scope="col" data-col-label="c1">0-14 anos</th>
+            <th scope="col" data-col-label="c2">15/ + anos</th>
         </thead>
         <tbody>
             <tr>
@@ -2193,7 +2193,7 @@
             </tr>
         </tbody>
     </table>
-    <table class="eden-c-table" data-eden-row-label-col-index="1">
+    <table class="eden-c-table" data-row-label-col-index="1">
         <colgroup>
             <col style="width: 50px">
             <col style="width: calc(320px + 50px * 8 + var(--eden-sys-space-100))">
@@ -2202,7 +2202,7 @@
         <thead>
             <th class="eden-u-border-none"></th>
             <th class="eden-u-border-none"></th>
-            <th class="eden-u-text-upper" scope="col" data-eden-col-label="c1">Total</th>
+            <th class="eden-u-text-upper" scope="col" data-col-label="c1">Total</th>
         </thead>
         <tbody>
             <tr>
@@ -2251,13 +2251,13 @@
             <input type="date" name="date" id="date" class="tes-c-footer__input tes-c-footer__input--date">
         </div>
     </footer>
-     <div class="eden-c-notes-editor tes-hiv__notes" data-eden-js="notes-editor">
+     <div class="eden-c-notes-editor tes-hiv__notes" data-js="notes-editor">
         <p 
             id="tes-notes"
             class="eden-c-notes-editor__content" 
             contenteditable="true" 
-            data-eden-placeholder="Adicionar uma nota..." 
-            data-eden-js="report-notes">
+            data-placeholder="Adicionar uma nota..." 
+            data-js="report-notes">
         </p>
     </div>
 </div>

@@ -1,6 +1,6 @@
 @use '../../abstracts' as *;
 
-[data-eden-js="tes-report"] > header,
+[data-js="tes-report"] > header,
 .tes-c-footer,
 .eden-c-notes-editor {
     max-width: var(--eden-sys-page-content-max-width);

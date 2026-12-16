@@ -36,7 +36,7 @@
         flex: 1;
     }
 
-    .has-eden-toolbar & {
+    .has-toolbar & {
         --_bottom-offset: calc(var(--eden-sys-toolbar-height) + var(--eden-sys-keyboard-height));
         --_translate-y: calc(var(--_bottom-offset) * -1);
 
@@ -45,7 +45,7 @@
         }
     }
 
-    .has-eden-toolbar.has-keyboard-open & {
+    .has-toolbar.has-keyboard-open & {
         @include mobile-landscape {
             --_translate-y: calc(var(--eden-sys-keyboard-height) * -1);
         }

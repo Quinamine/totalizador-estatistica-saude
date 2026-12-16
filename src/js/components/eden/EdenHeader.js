@@ -8,8 +8,8 @@ export const EdenHeader = {
     },
 
     cacheElements() {
-        this.container = document.querySelector('[data-eden-js="header"]'); 
-        this.title = this.container.querySelector('[data-eden-js="header-title"]');
+        this.container = document.querySelector('[data-js="header"]'); 
+        this.title = this.container.querySelector('[data-js="header-title"]');
     },
 
     bindEvents() {
@@ -53,7 +53,7 @@ export const EdenHeader = {
         const currentPage = document.querySelector('.eden-c-page');
         if(!currentPage) return;
 
-        if(currentPage?.dataset.edenIgnoreHeaderScroll) {
+        if(currentPage?.dataset.ignoreHeaderScroll) {
             this.container.classList.remove('eden-c-header--static');
             return;
         }

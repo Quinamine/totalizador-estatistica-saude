@@ -52,11 +52,11 @@
 </head>
 
 <body>
-    <header class="eden-c-header eden-u-hide-on-print" data-eden-js="header">
+    <header class="eden-c-header eden-u-hide-on-print" data-js="header">
         <div class="eden-l-container eden-c-header__content">
             <div class="eden-c-header__brand-group">
                 <button class="eden-c-button eden-c-hamburger eden-c-header__menu-toggle"
-                    data-eden-action="sidebar:open" aria-label="Menu">
+                    data-action="sidebar:open" aria-label="Menu">
                     <div class="eden-c-hamburger__icon eden-c-header__toggle-icon eden-c-header__toggle-icon--bars">
                         <span class="eden-c-hamburger__bar"></span>
                         <span class="eden-c-hamburger__bar"></span>
@@ -71,13 +71,13 @@
                     <a href="index.html" class="eden-c-brand__title">TES</a>
                 </div>
                 </button>
-                <h1 class="eden-c-header__title" data-eden-js="header-title">Painel Principal</h1>
+                <h1 class="eden-c-header__title" data-js="header-title">Painel Principal</h1>
             </div>
-            <div class="eden-c-cell-position-bar" data-eden-js="cell-position-bar">
+            <div class="eden-c-cell-position-bar" data-js="cell-position-bar">
             </div>
-            <div class="eden-c-toolbar" data-eden-js="tes-toolbar">
+            <div class="eden-c-toolbar" data-js="tes-toolbar">
                 <button class="eden-c-button eden-c-button--stack eden-c-toolbar__action" disabled
-                    data-eden-action="report:clear">
+                    data-action="report:clear">
                     <svg class="eden-c-icon eden-u-hide-on-desktop" viewBox="0 0 24 24">
                         <polyline points="3 6 5 6 21 6"></polyline>
                         <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M10 11v6M14 11v6"></path>
@@ -86,7 +86,7 @@
                     <span class="eden-c-button__label">Limpar</span>
                 </button>
                 <button class="eden-c-button eden-c-button--stack eden-c-toolbar__action" disabled
-                    data-eden-action="report:auto-zero">
+                    data-action="report:auto-zero">
                     <svg class="eden-c-icon eden-u-hide-on-desktop" viewBox="0 0 24 24">
                         <rect width="20" height="20" x="2" y="2" rx="2" ry="2"></rect>
                         <circle r="6" cx="12" cy="12"></circle>
@@ -94,14 +94,14 @@
                     <span class="eden-c-button__label">Auto-zero</span>
                 </button>
                 <button class="eden-c-button eden-c-button--stack eden-c-toolbar__action eden-c-toolbar__action--filter"
-                    disabled data-eden-action="report:filter">
+                    disabled data-action="report:filter">
                     <svg class="eden-c-icon eden-u-hide-on-desktop" viewBox="0 0 24 24">
                         <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
                     </svg>
                     <span class="eden-c-button__label">Filtrar</span>
                 </button>
                 <button class="eden-c-button eden-c-button--stack eden-c-toolbar__action" disabled
-                    data-eden-action="report:print">
+                    data-action="report:print">
                     <svg class="eden-c-icon eden-u-hide-on-desktop" viewBox="0 0 24 24">
                         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                         <polyline points="14 2 14 8 20 8"></polyline>
@@ -112,7 +112,7 @@
                     <span class="eden-c-button__label eden-u-hide-on-desktop">Gerar PDF</span>
                 </button>
                 <button class="eden-c-button eden-c-button--stack eden-c-toolbar__action eden-c-toolbar__action--share"
-                    disabled data-eden-action="report:share">
+                    disabled data-action="report:share">
                     <svg class="eden-c-icon eden-u-hide-on-desktop" viewBox="0 0 24 24">
                         <circle r="2.5" cx="5" cy="12"></circle>
                         <circle r="2.5" cx="19" cy="6"></circle>
@@ -125,8 +125,8 @@
             </div>
         </div>
     </header>
-    <aside class="eden-c-sidebar eden-u-hide-on-print" data-eden-js="sidebar">
-        <button class="eden-c-button eden-c-sidebar__action-close" data-eden-action="sidebar:close"
+    <aside class="eden-c-sidebar eden-u-hide-on-print" data-js="sidebar">
+        <button class="eden-c-button eden-c-sidebar__action-close" data-action="sidebar:close"
             title="Ocultar menu lateral">
             <svg class="eden-c-icon eden-c-icon--small eden-u-hide-on-mobile" viewBox="0 0 24 24">
                 <path d="M17.5 18l-6-6 6-6M6.5 6v12" />
@@ -146,11 +146,11 @@
                 <small class="eden-c-brand__description">Totalizador de Estatística de Saúde</small>
             </div>
         </div>
-        <nav class="eden-c-sidebar__nav" data-eden-js="sidebar-nav">
+        <nav class="eden-c-sidebar__nav" data-js="sidebar-nav">
             <!-- Consultas -->
-            <div class="eden-c-sidebar__accordion" data-eden-js="sidebar-accordion">
+            <div class="eden-c-sidebar__accordion" data-js="sidebar-accordion">
                 <button class="eden-c-button eden-c-sidebar__accordion-header"
-                    data-eden-internal-action="sidebar-accordion:toggle">
+                    data-internal-action="sidebar-accordion:toggle">
                     CONSULTAS
                     <span class="eden-c-sidebar__chevron">❯</span>
                 </button>
@@ -158,25 +158,25 @@
                     <ul class="eden-c-sidebar__list">
                         <li>
                             <a href="?page=consultas" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="consultas">
+                                data-action="page:render" data-page-id="consultas">
                                 RM Consultas Externas
                             </a>
                         </li>
                         <li>
                             <a href="?page=ccd" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="ccd">
+                                data-action="page:render" data-page-id="ccd">
                                 RM CCD
                             </a>
                         </li>
                         <li>
                             <a href="?page=malaria" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="malaria">
+                                data-action="page:render" data-page-id="malaria">
                                 RM Malária
                             </a>
                         </li>
                         <li>
                             <a href="?page=saaj" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="saaj">
+                                data-action="page:render" data-page-id="saaj">
                                 RM SAAJ
                             </a>
                         </li>
@@ -184,9 +184,9 @@
                 </div>
             </div>
             <!-- Farmácia -->
-            <div class="eden-c-sidebar__accordion" data-eden-js="sidebar-accordion">
+            <div class="eden-c-sidebar__accordion" data-js="sidebar-accordion">
                 <button class="eden-c-button eden-c-sidebar__accordion-header"
-                    data-eden-internal-action="sidebar-accordion:toggle">
+                    data-internal-action="sidebar-accordion:toggle">
                     FARMÁCIA
                     <span class="eden-c-sidebar__chevron">❯</span>
                 </button>
@@ -194,7 +194,7 @@
                     <ul class="eden-c-sidebar__list">
                         <li>
                             <a href="?page=balancete" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="balancete">
+                                data-action="page:render" data-page-id="balancete">
                                 Requisição/Balancete
                             </a>
                         </li>
@@ -202,9 +202,9 @@
                 </div>
             </div>
             <!-- Nutrição -->
-            <div class="eden-c-sidebar__accordion" data-eden-js="sidebar-accordion">
+            <div class="eden-c-sidebar__accordion" data-js="sidebar-accordion">
                 <button class="eden-c-button eden-c-sidebar__accordion-header"
-                    data-eden-internal-action="sidebar-accordion:toggle">
+                    data-internal-action="sidebar-accordion:toggle">
                     NUTRIÇÃO
                     <span class="eden-c-sidebar__chevron">❯</span>
                 </button>
@@ -212,25 +212,25 @@
                     <ul class="eden-c-sidebar__list">
                         <li>
                             <a href="?page=nutricao" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="nutricao">
+                                data-action="page:render" data-page-id="nutricao">
                                 RM Nutrição
                             </a>
                         </li>
                         <li>
                             <a href="?page=tda-1" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="tda-1">
+                                data-action="page:render" data-page-id="tda-1">
                                 RM TDA 1
                             </a>
                         </li>
                         <li>
                             <a href="?page=tda-2" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="tda-2">
+                                data-action="page:render" data-page-id="tda-2">
                                 RM TDA 2
                             </a>
                         </li>
                         <li>
                             <a href="?page=tdi" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="tdi">
+                                data-action="page:render" data-page-id="tdi">
                                 RM TDI
                             </a>
                         </li>
@@ -238,9 +238,9 @@
                 </div>
             </div>
             <!-- ITS/HIV e SIDA -->
-            <div class="eden-c-sidebar__accordion" data-eden-js="sidebar-accordion">
+            <div class="eden-c-sidebar__accordion" data-js="sidebar-accordion">
                 <button class="eden-c-button eden-c-sidebar__accordion-header"
-                    data-eden-internal-action="sidebar-accordion:toggle">
+                    data-internal-action="sidebar-accordion:toggle">
                     ITS/HIV e SIDA
                     <span class="eden-c-sidebar__chevron">❯</span>
                 </button>
@@ -248,37 +248,37 @@
                     <ul class="eden-c-sidebar__list">
                         <li>
                             <a href="?page=ats" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="ats">
+                                data-action="page:render" data-page-id="ats">
                                 RM ATS
                             </a>
                         </li>
                         <li>
                             <a href="?page=hiv-sida" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="hiv-sida">
+                                data-action="page:render" data-page-id="hiv-sida">
                                 RM HIV/SIDA
                             </a>
                         </li>
                         <li>
                             <a href="?page=prep" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="prep">
+                                data-action="page:render" data-page-id="prep">
                                 RM PrEP
                             </a>
                         </li>
                         <li>
                             <a href="?page=dah" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="dah">
+                                data-action="page:render" data-page-id="dah">
                                 RM DAH
                             </a>
                         </li>
                         <li>
                             <a href="?page=its" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="its">
+                                data-action="page:render" data-page-id="its">
                                 RM ITS
                             </a>
                         </li>
                         <li>
                             <a href="?page=apss-pp" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="apss-pp">
+                                data-action="page:render" data-page-id="apss-pp">
                                 RT APSS/PP
                             </a>
                         </li>
@@ -286,9 +286,9 @@
                 </div>
             </div>
             <!-- Tuberculose -->
-            <div class="eden-c-sidebar__accordion" data-eden-js="sidebar-accordion">
+            <div class="eden-c-sidebar__accordion" data-js="sidebar-accordion">
                 <button class="eden-c-button eden-c-sidebar__accordion-header"
-                    data-eden-internal-action="sidebar-accordion:toggle">
+                    data-internal-action="sidebar-accordion:toggle">
                     TUBERCULOSE
                     <span class="eden-c-sidebar__chevron">❯</span>
                 </button>
@@ -296,73 +296,73 @@
                     <ul class="eden-c-sidebar__list">
                         <li>
                             <a href="?page=pnct-provisorio" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-provisorio">
+                                data-action="page:render" data-page-id="pnct-provisorio">
                                 PNCT Provisório
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-01a" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-01a">
+                                data-action="page:render" data-page-id="pnct-01a">
                                 PNCT 01A
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-07" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-07">
+                                data-action="page:render" data-page-id="pnct-07">
                                 PNCT 07
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-ic-10a" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-ic-10a">
+                                data-action="page:render" data-page-id="pnct-ic-10a">
                                 PNCT IC-10A
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-r05" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-r05">
+                                data-action="page:render" data-page-id="pnct-r05">
                                 PNCT R05
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-r06" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-r06">
+                                data-action="page:render" data-page-id="pnct-r06">
                                 PNCT R06
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-r07" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-r07">
+                                data-action="page:render" data-page-id="pnct-r07">
                                 PNCT R07
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-08" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-08">
+                                data-action="page:render" data-page-id="pnct-08">
                                 PNCT 08
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-09" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-09">
+                                data-action="page:render" data-page-id="pnct-09">
                                 PNCT 09
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-11a" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-11a">
+                                data-action="page:render" data-page-id="pnct-11a">
                                 PNCT APSS 11A
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-12" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-12">
+                                data-action="page:render" data-page-id="pnct-12">
                                 PNCT 12
                             </a>
                         </li>
                         <li>
                             <a href="?page=pnct-14d" class="eden-c-button eden-c-sidebar__item"
-                                data-eden-action="page:render" data-eden-page-id="pnct-14d">
+                                data-action="page:render" data-page-id="pnct-14d">
                                 PNCT 14D
                             </a>
                         </li>
@@ -371,9 +371,9 @@
             </div>
         </nav>
     </aside>
-    <div class="eden-l-overlay eden-u-hide-on-print" data-eden-js="overlay" data-eden-action="sidebar:close"></div>
+    <div class="eden-l-overlay eden-u-hide-on-print" data-js="overlay" data-action="sidebar:close"></div>
     <main>
-        <section class="eden-l-container eden-c-content-area" data-eden-js="content-area">
+        <section class="eden-l-container eden-c-content-area" data-js="content-area">
             <div class="eden-c-content-area__welcome">
                 <p>Selecione uma ficha no menu lateral para começar.</p>
             </div>
@@ -382,16 +382,16 @@
     <footer class="eden-c-footer eden-u-hide-on-print">
         <div class="eden-l-container eden-c-footer__content">
             <nav class="eden-c-footer__legal-nav">
-                <a href="?page=termos" class="eden-c-button eden-c-footer__legal-button" data-eden-action="page:render"
-                    data-eden-page-id="termos">
+                <a href="?page=termos" class="eden-c-button eden-c-footer__legal-button" data-action="page:render"
+                    data-page-id="termos">
                     Termos
                 </a>
-                <a href="?page=termos" class="eden-c-button eden-c-footer__legal-button" data-eden-action="page:render"
-                    data-eden-page-id="privacidade">
+                <a href="?page=termos" class="eden-c-button eden-c-footer__legal-button" data-action="page:render"
+                    data-page-id="privacidade">
                     Privacidade
                 </a>
-                <a href="?page=termos" class="eden-c-button eden-c-footer__legal-button" data-eden-action="page:render"
-                    data-eden-page-id="suporte">
+                <a href="?page=termos" class="eden-c-button eden-c-footer__legal-button" data-action="page:render"
+                    data-page-id="suporte">
                     Suporte
                 </a>
             </nav>

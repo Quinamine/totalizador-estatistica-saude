@@ -40,11 +40,11 @@
         top: 0;
     }
 
-    .has-eden-sidebar-open & {
+    .has-sidebar-open & {
         --_translate-x: 0;
     }
 
-    .has-eden-sidebar-closed & { 
+    .has-sidebar-closed & { 
         @include desktop {
             --_translate-x: -100%;
         }

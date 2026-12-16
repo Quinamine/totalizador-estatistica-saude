@@ -10,8 +10,8 @@ export const EdenToolbar = {
     },
 
     cacheElements() {
-        this.container = document.querySelector('[data-eden-js="tes-toolbar"');
-        this.buttons = this.container.querySelectorAll('[data-eden-action]');
+        this.container = document.querySelector('[data-js="tes-toolbar"');
+        this.buttons = this.container.querySelectorAll('[data-action]');
     },
 
     bindEvents() {
